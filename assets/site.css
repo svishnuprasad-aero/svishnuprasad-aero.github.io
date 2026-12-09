@@ -83,7 +83,24 @@ a:focus-visible,button:focus-visible{outline:2px solid #7FB0FF;outline-offset:3p
   h3.disp{font-size:clamp(28px,8vw,48px)!important}
   .l-craft{opacity:.35;right:-12%!important;height:56vh}
   .card{position:relative!important;top:auto!important;height:auto!important;margin-bottom:24px!important}
-  .launch,.parx{display:none}
+  .launch{display:block;position:absolute;right:12px;top:52px;margin:0!important;width:clamp(40px,12vw,76px)!important;pointer-events:none}
+  .parx{display:block;margin-top:48px!important;pointer-events:none}
+  .parx>div{max-width:100%!important;margin-inline:auto!important}
+  #work>div{padding:96px 20px 40px!important;gap:32px!important}
+  #work>div>div:first-child{flex:1 1 100%!important;min-width:0}
+  #work>div>div:first-child>div{position:relative!important;top:auto!important;padding-right:clamp(72px,24vw,140px);min-height:190px}
+  #work .card>div{min-width:0!important}
+  #work .card>div:last-child{padding:32px 24px!important}
+  .l-copy>div{padding-inline:20px!important}
+  .l-copy h1{max-width:min(100%,760px)!important;overflow-wrap:break-word}
+  #skills{padding-inline:20px!important}
+  #research [style*="grid-template-columns:repeat(auto-fit,minmax(300px"]{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))!important}
+  main>section{padding-inline:20px!important}
+  main>section>div{min-width:0}
+  main>section img{object-fit:contain}
+  main pre{overflow-wrap:anywhere}
+  main dl{min-width:0}
+  main dt,main dd{overflow-wrap:anywhere}
   section [style*="padding:140px 40px"],section [style*="padding:160px 40px"]{padding:96px 20px!important}
   header > div{padding:16px 20px!important}
   header nav{gap:16px!important}
