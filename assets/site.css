@@ -70,10 +70,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #7FB0FF;outline-offset:3p
 .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .slot:has(img){border-style:solid}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+
+/* hero fits any window height */
+.hero{height:calc(100vh + 760px)!important}
+.hero>div{height:100vh!important;min-height:600px}
+.l-craft{top:max(88px,11vh)!important;height:min(68vh,640px);width:auto!important;right:max(4%,calc((100vw - 1360px)/2 + 60px))!important}
+.l-craft>svg{height:100%;width:auto}
+.l-copy{bottom:max(40px,7vh)!important}
+.l-copy h1{font-size:clamp(48px,min(8.4vw,12vh),128px)!important}
 @media (max-width:900px){
   h1.disp,h2.disp,p.disp{font-size:clamp(40px,11vw,88px)!important}
   h3.disp{font-size:clamp(28px,8vw,48px)!important}
-  .l-craft{opacity:.35;right:-10%!important;width:min(260px,60vw)!important}
+  .l-craft{opacity:.35;right:-12%!important;height:56vh}
   .card{position:relative!important;top:auto!important;height:auto!important;margin-bottom:24px!important}
   .launch,.parx{display:none}
   section [style*="padding:140px 40px"],section [style*="padding:160px 40px"]{padding:96px 20px!important}
