@@ -138,13 +138,18 @@
 <div class="slot" style="position:absolute;inset:20px">
 <style>
 .rec-nose{animation:rec-nose-motion 9s ease-in-out infinite}
+.rec-booster-position{animation:rec-booster-position 9s ease-in-out infinite}
+@keyframes rec-booster-position{
+0%,18%,100%{transform:translate(35px,-35px)}
+38%,60%,84%{transform:translate(0px,0px)}
+}
 .rec-spring-symbol{animation:rec-symbol-motion 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .rec-canopy{animation:rec-canopy-motion 9s ease-in-out infinite}
 .rec-lines{animation:rec-lines-motion 9s ease-in-out infinite}
 @keyframes rec-nose-motion{
-0%,18%,100%{transform:translate(125px,146px) rotate(142deg)}
-38%{transform:translate(157px,105px) rotate(142deg)}
-60%,84%{transform:translate(208px,157px) rotate(0deg)}
+0%,18%,100%{transform:translate(160px,111px) rotate(-142deg) scaleX(.8421053)}
+38%{transform:translate(157px,105px) rotate(-142deg) scaleX(.8421053)}
+60%,84%{transform:translate(208px,157px) rotate(0deg) scaleX(1)}
 }
 @keyframes rec-symbol-motion{
 0%,18%,100%{transform:scaleX(.65)}
@@ -161,6 +166,7 @@
 }
 @media(prefers-reduced-motion:reduce){
 .rec-nose{animation:none;transform:translate(208px,157px)}
+.rec-booster-position{animation:none;transform:none}
 .rec-spring-symbol{animation:none}
 .rec-canopy{animation:none;transform:translate(160px,76px);opacity:1}
 .rec-lines{animation:none;opacity:1}
@@ -173,7 +179,7 @@
 </defs>
 <rect width="320" height="275" fill="url(#rec-compact-grid)"/>
 <g stroke="#7FB0FF" stroke-width="1.5" stroke-linejoin="round">
-<g transform="translate(125 146) rotate(128)" fill="#12243E">
+<g class="rec-booster-position"><g transform="translate(125 146) rotate(128)" fill="#12243E">
 <path d="M0 -16H100V16H0Z" fill-opacity=".45"/>
 <path d="M76 -16L102 -30H88L60 -16M76 16L102 30H88L60 16"/>
 <path d="M0 -16V16" stroke="#D6DCE6"/>
@@ -188,7 +194,7 @@
 <use href="#rec-symbol-coil" y="11"/>
 </g>
 </g>
-</g>
+</g></g>
 <g class="rec-nose" fill="#12243E">
 <path d="M-19 0H19Q17 26 0 53Q-17 26 -19 0Z"/>
 </g>
