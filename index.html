@@ -135,7 +135,74 @@
 <article class="card" style="position:sticky;top:110px;height:560px;margin-bottom:140px;border-radius:24px;overflow:hidden;background:#0D1320;border:1px solid #1E293B;box-shadow:0 -24px 60px rgba(0,0,0,.55);display:flex;flex-wrap:wrap">
 <div style="position:relative;flex:1 1 380px;min-height:260px;background:radial-gradient(80% 80% at 30% 40%,#0E2A55 0%,#0A1220 55%,#05070B 100%);overflow:hidden">
 <p class="disp" aria-hidden="true" style="position:absolute;right:-10px;bottom:-40px;margin:0;font-size:300px;color:transparent;-webkit-text-stroke:1px rgba(127,176,255,.22)">01</p>
-<div class="slot" style="position:absolute;inset:20px"><p class="eyebrow">Image slot · canopy inflation test, 3D-printed prototype</p><img src="assets/img/recovery-canopy.jpg" alt="Non-pyrotechnic recovery" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="position:absolute;inset:20px">
+<style>
+.rec-nose{animation:rec-nose-motion 9s ease-in-out infinite}
+.rec-spring-symbol{animation:rec-symbol-motion 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.rec-canopy{animation:rec-canopy-motion 9s ease-in-out infinite}
+.rec-lines{animation:rec-lines-motion 9s ease-in-out infinite}
+@keyframes rec-nose-motion{
+0%,18%,100%{transform:translate(125px,146px) rotate(142deg)}
+38%{transform:translate(157px,105px) rotate(142deg)}
+60%,84%{transform:translate(208px,157px) rotate(0deg)}
+}
+@keyframes rec-symbol-motion{
+0%,18%,100%{transform:scaleX(.65)}
+38%,84%{transform:scaleX(1)}
+}
+@keyframes rec-canopy-motion{
+0%,18%,100%{transform:translate(125px,146px) scale(0);opacity:0}
+38%{transform:translate(150px,125px) scale(.12);opacity:1}
+60%,84%{transform:translate(160px,76px) scale(1);opacity:1}
+}
+@keyframes rec-lines-motion{
+0%,38%,100%{opacity:0}
+60%,84%{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+.rec-nose{animation:none;transform:translate(208px,157px)}
+.rec-spring-symbol{animation:none}
+.rec-canopy{animation:none;transform:translate(160px,76px);opacity:1}
+.rec-lines{animation:none;opacity:1}
+}
+</style>
+<svg viewBox="0 0 320 275" role="img" aria-label="Conceptual, not-to-scale recovery animation with symbolic stored-energy illustration and parachute deployment" style="width:100%;height:100%;max-width:440px">
+<defs>
+<pattern id="rec-compact-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7FB0FF" stroke-opacity=".08"/></pattern>
+<path id="rec-symbol-coil" d="M0 0Q2 -3 4 0T8 0T12 0T16 0T20 0" fill="none" stroke="#C9D2E0" stroke-width="1.2"/>
+</defs>
+<rect width="320" height="275" fill="url(#rec-compact-grid)"/>
+<g stroke="#7FB0FF" stroke-width="1.5" stroke-linejoin="round">
+<g transform="translate(125 146) rotate(128)" fill="#12243E">
+<path d="M0 -16H100V16H0Z" fill-opacity=".45"/>
+<path d="M76 -16L102 -30H88L60 -16M76 16L102 30H88L60 16"/>
+<path d="M0 -16V16" stroke="#D6DCE6"/>
+<!-- Symbolic energy graphic, not a hardware drawing -->
+<g transform="translate(28 0)">
+<g class="rec-spring-symbol">
+<rect x="-4" y="-14" width="4" height="28" rx="1" fill="#2563EB"/>
+<rect x="20" y="-14" width="4" height="28" rx="1" fill="#2563EB"/>
+<use href="#rec-symbol-coil" y="-10"/>
+<use href="#rec-symbol-coil" y="-3"/>
+<use href="#rec-symbol-coil" y="4"/>
+<use href="#rec-symbol-coil" y="11"/>
+</g>
+</g>
+</g>
+<g class="rec-nose" fill="#12243E">
+<path d="M-19 0H19Q17 26 0 53Q-17 26 -19 0Z"/>
+</g>
+<g class="rec-canopy">
+<path d="M-76 0Q0 -103 76 0Q51 -17 26 0Q0 -17 -26 0Q-51 -17 -76 0Z" fill="#193961"/>
+<path d="M-76 0L0 46L76 0M-26 0L0 46L26 0" fill="none" stroke="#B3C9E5"/>
+</g>
+<g class="rec-lines" fill="none" stroke="#B3C9E5">
+<path d="M160 122L125 146M160 122L208 157"/>
+</g>
+</g>
+<text x="160" y="263" text-anchor="middle" fill="#8B95A7" font-family="'JetBrains Mono',monospace" font-size="9" letter-spacing="1.2">CONCEPTUAL · NOT TO SCALE</text>
+</svg>
+</div>
 </div>
 <div style="position:relative;flex:1 1 380px;min-width:0;padding:48px 44px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:18px">
 <p class="eyebrow" style="margin:0;color:#7FB0FF">01 · Aerospace · Recovery</p>
