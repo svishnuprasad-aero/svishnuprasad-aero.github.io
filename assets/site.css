@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #7FB0FF;outline-offset:3p
 @media (max-width:900px){
   h1.disp,h2.disp,p.disp{font-size:clamp(40px,11vw,88px)!important}
   h3.disp{font-size:clamp(28px,8vw,48px)!important}
-  .l-craft{opacity:.35;right:-12%!important;height:56vh}
+  .l-craft{opacity:.35;right:4%!important;height:39.2vh}
   .card{position:relative!important;top:auto!important;height:auto!important;margin-bottom:24px!important}
   .launch{display:block;position:absolute;right:12px;top:52px;margin:0!important;width:clamp(40px,12vw,76px)!important;pointer-events:none}
   .parx{display:block;margin-top:48px!important;pointer-events:none}
@@ -92,15 +92,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #7FB0FF;outline-offset:3p
   #work .card>div{min-width:0!important}
   #work .card>div:last-child{padding:32px 24px!important}
   .l-copy>div{padding-inline:20px!important}
-  .l-copy h1{font-size:clamp(40px,15.6vw,88px)!important;max-width:100%!important;overflow-wrap:normal}
-  .hero{height:calc(max(100svh,820px) + 520px)!important;padding-inline:0!important}
-  .hero>div{height:max(100svh,820px)!important;top:min(0px,calc(100svh - 820px))!important}
-  .l-copy{top:clamp(112px,18vw,160px);bottom:auto!important}
-  .l-copy>div{padding-inline:clamp(24px,6vw,40px)!important}
-  .l-craft{top:72px!important;right:7%!important;height:clamp(120px,41vw,210px);opacity:.7}
-  .l-copy h1 .hero-line{display:block;white-space:nowrap}
-  .l-copy h1 .hero-line:nth-child(2){white-space:normal}
-  .l-copy h1 .hero-line:nth-child(3){white-space:normal}
+  .l-copy h1{max-width:min(100%,760px)!important;overflow-wrap:break-word}
   #skills{padding-inline:20px!important}
   #research [style*="grid-template-columns:repeat(auto-fit,minmax(300px"]{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))!important}
   main>section{padding-inline:20px!important}
