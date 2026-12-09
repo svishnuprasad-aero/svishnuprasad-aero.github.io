@@ -110,8 +110,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #7FB0FF;outline-offset:3p
   main dl{min-width:0}
   main dt,main dd{overflow-wrap:anywhere}
   section [style*="padding:140px 40px"],section [style*="padding:160px 40px"]{padding:96px 20px!important}
-  header > div{padding:16px 20px!important}
-  header nav{gap:16px!important}
+  header.glass > div{padding:12px clamp(10px,4vw,20px)!important;gap:6px!important}
+  header.glass nav{width:100%;flex-wrap:nowrap!important;justify-content:space-between;gap:4px!important;font-size:clamp(8px,2.5vw,12px)!important;letter-spacing:.055em!important}
+  header.glass nav a{white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+  header.glass + main section[id]{scroll-margin-top:100px}
 }
 
 .grid-bg{background-image:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px);background-size:32px 32px}
