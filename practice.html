@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFM audits &amp; RFQ automation — S. Vishnu Prasad</title>
+<meta name="description" content="DFM review process and an RFQ-tracking automation built during a manufacturing engineering internship.">
+<meta property="og:title" content="DFM audits &amp; RFQ automation — S. Vishnu Prasad">
+<meta property="og:description" content="DFM review process and an RFQ-tracking automation built during a manufacturing engineering internship.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#05070B">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grid-bg" style="min-height:100vh;color:#F5F7FA;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;background-color:#05070B">
+<header style="max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B">
+<a href="index.html#work" style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#C9D2E0">← HOME</a>
+<a href="index.html" class="disp" style="font-size:24px;letter-spacing:.06em">S. Vishnu Prasad</a>
+</header>
+<main id="main">
+<section style="max-width:1280px;margin:0 auto;padding:56px 40px 32px">
+<div style="border:1px solid #334155;border-radius:4px;display:flex;flex-wrap:wrap">
+<div style="flex:1 1 560px;min-width:0;padding:32px;border-right:1px solid #334155">
+<p style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:#3B82F6">ENGINEERING PRACTICE · DFM</p>
+<h1 class="disp" style="margin:0;font-size:88px;line-height:.95">DFM audits &amp; RFQ automation</h1>
+<p style="margin:16px 0 0;font-size:19px;color:#C9D2E0;max-width:640px">How a part gets reviewed before it is priced, and a small tool that took the busywork out of tracking quotes. Customer parts and partner details are confidential, so this page shows the process only.</p>
+</div>
+<dl style="flex:0 1 380px;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-family:'JetBrains Mono',monospace;font-size:12px"><div style="padding:18px 20px;border-bottom:1px solid #334155;border-right:1px solid #334155;"><dt style="color:#8B95A7">ROLE</dt><dd style="margin:4px 0 0">Mfg. Eng. Intern</dd></div><div style="padding:18px 20px;border-bottom:1px solid #334155;"><dt style="color:#8B95A7">COMPANY</dt><dd style="margin:4px 0 0">Fictiv</dd></div><div style="padding:18px 20px;border-bottom:1px solid #334155;border-right:1px solid #334155;"><dt style="color:#8B95A7">DATES</dt><dd style="margin:4px 0 0">Mar – Sep 2026</dd></div><div style="padding:18px 20px;border-bottom:1px solid #334155;"><dt style="color:#8B95A7">PARTS</dt><dd style="margin:4px 0 0">50+ audited</dd></div><div style="padding:18px 20px;border-right:1px solid #334155;"><dt style="color:#8B95A7">VENDORS</dt><dd style="margin:4px 0 0">10+</dd></div><div style="padding:18px 20px;"><dt style="color:#8B95A7">AUTOMATION</dt><dd style="margin:4px 0 0">6.5 → ~2 h/week</dd></div></dl>
+</div>
+</section>
+<section style="max-width:1280px;margin:0 auto;padding:32px 40px"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">01 THE REVIEW LOOP</h2>
+<ol style='margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px'><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">01</p><h3 class="disp" style="margin:6px 0 8px;font-size:32px">Audit</h3><p style="margin:0;color:#C9D2E0;font-size:15px">CAD models, drawings and every GD&amp;T callout, before anything is priced.</p></li><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">02</p><h3 class="disp" style="margin:6px 0 8px;font-size:32px">Flag</h3><p style="margin:0;color:#C9D2E0;font-size:15px">Tolerance-driven and manufacturability risks that would come back as requotes or rework.</p></li><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">03</p><h3 class="disp" style="margin:6px 0 8px;font-size:32px">Cost</h3><p style="margin:0;color:#C9D2E0;font-size:15px">Should-cost: material, tooling, lead time, post-processing.</p></li><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">04</p><h3 class="disp" style="margin:6px 0 8px;font-size:32px">Align</h3><p style="margin:0;color:#C9D2E0;font-size:15px">Resolve DFM concerns directly with the vendor before the part is quoted.</p></li></ol></section><section style="max-width:1280px;margin:0 auto;padding:32px 40px;display:flex;flex-wrap:wrap;gap:40px"><div style="flex:1 1 520px;min-width:0"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">02 WHAT I CHECK FIRST</h2>
+<ol style="margin:0;padding-left:20px;color:#C9D2E0;display:flex;flex-direction:column;gap:10px"><li>Internal corner radii against standard end-mill sizes — sharp internal corners quietly force EDM or a redesign.</li><li>Pocket and slot depth-to-width ratios that drive chatter, special tooling and cycle time.</li><li>Tolerances tighter than the function needs — the most common silent cost driver.</li><li>Datum scheme and setup count: one fixturing, or three?</li><li>Features that decide the process family — when a part wants to be sheet metal or additive instead of CNC.</li></ol></div></section><section style="max-width:1280px;margin:0 auto;padding:32px 40px"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">03 RFQ TRACKING AUTOMATION</h2>
+<p style='margin:0 0 16px;color:#C9D2E0;max-width:760px'>Tracking quote requests across 13 manufacturing partners took about 6.5 hours a week by hand. A daily Google Apps Script job now does most of it, cutting that to about 2 hours.</p><ol style='margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px'><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">LAYER 1 · AUTO</p><h3 class="disp" style="margin:6px 0 8px;font-size:30px">Fetch</h3><p style="margin:0;color:#C9D2E0;font-size:15px">One Gmail search catches every RFQ email; a message-ID check stops duplicates.</p></li><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">LAYER 2 · AUTO</p><h3 class="disp" style="margin:6px 0 8px;font-size:30px">Classify</h3><p style="margin:0;color:#C9D2E0;font-size:15px">Sender, to and cc are matched to the right manufacturing partner; emails with several RFQ IDs are split into separate rows.</p></li><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3B82F6">LAYER 3 · AUTO</p><h3 class="disp" style="margin:6px 0 8px;font-size:30px">Route</h3><p style="margin:0;color:#C9D2E0;font-size:15px">Rows go to each partner's tracking tab with owner, RFQ ID and dates filled in; replies stamp the return date.</p></li><li style="border:1px solid #1E293B;border-radius:4px;background:#111827;padding:20px;list-style:none"><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#E7C46A">STILL MANUAL</p><h3 class="disp" style="margin:6px 0 8px;font-size:30px">Status lookup</h3><p style="margin:0;color:#C9D2E0;font-size:15px">Opportunity status stays a human check, because RFQ IDs don't always map one-to-one.</p></li></ol><pre style="margin:20px 0 0;padding:16px 20px;background:#0D1424;border:1px solid #1E293B;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.8;color:#E2E8F0;white-space:pre-wrap">Stack: Google Apps Script · Gmail · Google Sheets · time-driven trigger
+Safety: message-ID dedupe · resumable backfill that saves its place before the 6-minute script limit</pre></section>
+<section style="max-width:1280px;margin:0 auto;padding:24px 40px 96px">
+<div style="border-top:1px solid #1E293B;padding-top:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px">
+<a href="index.html#work" class="arrow">← Back</a>
+</div>
+</section>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micro-UAV wing redesign — S. Vishnu Prasad</title>
+<meta name="description" content="Resizing a stalling micro-UAV wing: wing cube loading 14.8 to 9, Clark Y selected in XFLR5, CFD in ANSYS Fluent.">
+<meta property="og:title" content="Micro-UAV wing redesign — S. Vishnu Prasad">
+<meta property="og:description" content="Resizing a stalling micro-UAV wing: wing cube loading 14.8 to 9, Clark Y selected in XFLR5, CFD in ANSYS Fluent.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#05070B">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grid-bg" style="min-height:100vh;color:#F5F7FA;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;background-color:#05070B">
+<header style="max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B">
+<a href="../index.html#work" style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#C9D2E0">← ALL WORK</a>
+<a href="../index.html" class="disp" style="font-size:24px;letter-spacing:.06em">S. Vishnu Prasad</a>
+</header>
+<main id="main">
+<section style="max-width:1280px;margin:0 auto;padding:56px 40px 32px">
+<div style="border:1px solid #334155;border-radius:4px;display:flex;flex-wrap:wrap">
+<div style="flex:1 1 560px;min-width:0;padding:32px;border-right:1px solid #334155">
+<p style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:#3B82F6">CASE STUDY 04 · AERODYNAMICS · CFD</p>
+<h1 class="disp" style="margin:0;font-size:88px;line-height:.95">Micro-UAV wing redesign</h1>
+<p style="margin:16px 0 0;font-size:19px;color:#C9D2E0;max-width:640px">A fixed-wing micro-UAV was stalling at low angles of attack. The wing was resized for a heavier all-up weight, a better airfoil was chosen, and the new wing was modelled and checked in CFD.</p>
+</div>
+<dl style="flex:0 1 380px;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-family:'JetBrains Mono',monospace;font-size:12px"><div style="padding:18px 20px;border-bottom:1px solid #334155;border-right:1px solid #334155;"><dt style="color:#8B95A7">DATE</dt><dd style="margin:4px 0 0">2024 – 25</dd></div><div style="padding:18px 20px;border-bottom:1px solid #334155;"><dt style="color:#8B95A7">TYPE</dt><dd style="margin:4px 0 0">B.E. project</dd></div><div style="padding:18px 20px;border-bottom:1px solid #334155;border-right:1px solid #334155;"><dt style="color:#8B95A7">TEAM</dt><dd style="margin:4px 0 0">4 students</dd></div><div style="padding:18px 20px;border-bottom:1px solid #334155;"><dt style="color:#8B95A7">TOOLS</dt><dd style="margin:4px 0 0">XFLR5, Fusion 360, Fluent</dd></div><div style="padding:18px 20px;border-right:1px solid #334155;"><dt style="color:#8B95A7">MY PART</dt><dd style="margin:4px 0 0">Sizing, CAD, CFD</dd></div><div style="padding:18px 20px;"><dt style="color:#8B95A7">AUW</dt><dd style="margin:4px 0 0">2.5 kg</dd></div></dl>
+</div>
+</section>
+<section style="max-width:1280px;margin:0 auto;padding:32px 40px;display:flex;flex-wrap:wrap;gap:40px"><div style="flex:1 1 520px;min-width:0"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">01 PROBLEM</h2>
+<p style="margin:0 0 16px;color:#C9D2E0">The original sizing left out the landing gear. With about 300 g of gear and a 200 g margin, the all-up weight became 2.5 kg, and the wing cube loading rose to 14.8 — above 12, where an aircraft reaches stall speeds easily.</p><p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;color:#8B95A7">MY PART · wing sizing calcs · Fusion 360 CAD · ANSYS Fluent CFD</p></div><div style="flex:1 1 520px;min-width:0"><div class="slot" style="height:320px;margin:0 0 20px"><p class="eyebrow">Image slot · Fusion 360 wing render</p><img src="../assets/img/uav-render.jpg" alt="Fusion 360 model of the redesigned wing" loading="lazy" onerror="this.remove()"></div></div></section><section style="max-width:1280px;margin:0 auto;padding:32px 40px;display:flex;flex-wrap:wrap;gap:40px"><div style="flex:1 1 520px;min-width:0"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">02 WING SIZING</h2>
+<p style="margin:0 0 16px;color:#C9D2E0">Setting the wing cube loading to 9 (the "good flyer" band is 7–12) fixed the lifting area. Keeping the tail area and choosing an aspect ratio of 7 gave the new span and chord.</p><pre style="margin:20px 0 0;padding:16px 20px;background:#0D1424;border:1px solid #1E293B;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1.8;color:#E2E8F0;white-space:pre-wrap">C  = W / LA^1.5
+LA = (2.5 / 9)^(2/3) = 0.4257 m²
+S  = LA − tail = 0.4257 − 0.035 ≈ 0.39 m²
+b  = √(AR · S) = √(7 × 0.39) ≈ 1.65 m   c = S / b ≈ 0.236 m</pre></div><div style="flex:1 1 520px;min-width:0"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">03 OLD VS NEW</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#8B95A7"><th>PARAMETER</th><th>ORIGINAL</th><th>REDESIGN</th></tr></thead><tbody><tr><td>Span</td><td style="font-family:'JetBrains Mono',monospace">1.50 m</td><td style="font-family:'JetBrains Mono',monospace">1.65 m</td></tr><tr><td>Chord</td><td style="font-family:'JetBrains Mono',monospace">0.180 m</td><td style="font-family:'JetBrains Mono',monospace">0.236 m</td></tr><tr><td>Wing area</td><td style="font-family:'JetBrains Mono',monospace">0.27 m²</td><td style="font-family:'JetBrains Mono',monospace">0.39 m²</td></tr><tr><td>Aspect ratio</td><td style="font-family:'JetBrains Mono',monospace">8.33</td><td style="font-family:'JetBrains Mono',monospace">7</td></tr><tr><td>Wing cube loading</td><td style="font-family:'JetBrains Mono',monospace">14.8</td><td style="font-family:'JetBrains Mono',monospace">9</td></tr></tbody></table></div></div></section><section style="max-width:1280px;margin:0 auto;padding:32px 40px;display:flex;flex-wrap:wrap;gap:40px"><div style="flex:1 1 520px;min-width:0"><h2 style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#3B82F6">04 AIRFOIL, CAD &amp; CFD</h2>
+<p style="margin:0 0 16px;color:#C9D2E0">The team compared Clark Y and E214 in XFLR5 from 0–20° angle of attack. Clark Y gave more lift, stalled later and had a better lift-to-drag ratio, so it was selected.</p><p style="margin:0 0 16px;color:#C9D2E0">I modelled both wings in Fusion 360 from UIUC airfoil coordinates, meshed and refined them, and ran them in ANSYS Fluent for pressure, velocity and turbulence fields. The Clark Y wing came out preferable, and the design was ready for fabrication.</p></div><div style="flex:1 1 520px;min-width:0"><div class="slot" style="height:320px;margin:0 0 20px"><p class="eyebrow">Image slot · Fluent pressure contour</p><img src="../assets/img/uav-cfd.jpg" alt="ANSYS Fluent pressure contour on the wing" loading="lazy" onerror="this.remove()"></div></div></section>
+<section style="max-width:1280px;margin:0 auto;padding:24px 40px 96px">
+<div style="border-top:1px solid #1E293B;padding-top:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px">
+<a href="../index.html#work" class="arrow">← Back</a>
+</div>
+</section>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+body{margin:0;background:#05070B}
+a{color:#F5F7FA;text-decoration:none}a:hover{color:#7FB0FF}
+.disp{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;line-height:.92}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8B95A7}
+.arrow{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid currentColor}
+.glass{background:rgba(14,22,38,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(148,163,184,.18)}
+@keyframes stars{to{transform:translateY(160px)}}
+@keyframes earth{to{transform:translateY(-260px) scale(1.18)}}
+@keyframes craft{to{transform:translateY(-160px) scale(1.18)}}
+@keyframes chute{to{transform:translate(-60px,300px) rotate(6deg)}}
+@keyframes ring{to{transform:rotate(75deg) scale(1.1)}}
+@keyframes grid{to{transform:translate(-160px,120px) rotate(-14deg)}}
+@keyframes descend{from{transform:translateY(-220px) rotate(-4deg)}to{transform:translateY(260px) rotate(3deg)}}
+@keyframes word{to{transform:translateX(-420px)}}
+@keyframes lift{to{transform:translateY(-140px);opacity:0}}
+@keyframes up{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+@keyframes par1{from{transform:translateY(80px)}to{transform:translateY(-80px)}}
+@keyframes par2{from{transform:translateY(180px)}to{transform:translateY(-180px)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes slide{from{transform:translateX(220px)}to{transform:translateX(-160px)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(140deg)}}
+@keyframes launch{from{transform:translateY(120px)}to{transform:translateY(-260px)}}
+@keyframes cruise{from{transform:translate(260px,320px) rotate(-60deg)}to{transform:translate(-520px,-120px) rotate(-60deg)}}
+@keyframes drift{from{transform:translate(-60px,60px) rotate(-6deg)}to{transform:translate(120px,-80px) rotate(6deg)}}
+@keyframes sink{to{transform:scale(.92);filter:brightness(.55)}}
+@keyframes hover{from{transform:translateY(10px) rotate(-1.5deg)}to{transform:translateY(-14px) rotate(1.5deg)}}
+@keyframes flick{0%{opacity:.55}50%{opacity:1}100%{opacity:.7}}
+@keyframes bob{from{transform:translate(-14px,8px) rotate(-1deg)}to{transform:translate(14px,-8px) rotate(1deg)}}
+@keyframes rise{from{transform:translateY(30px)}to{transform:translateY(-36px)}}
+@keyframes jitter{0%,100%{translate:0 0}25%{translate:.6px 0}75%{translate:-.6px 0}}
+@keyframes flyloop{0%{transform:translateY(520px);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateY(-1100px);opacity:0}}
+@keyframes orbit{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(70px,-34px) rotate(4deg)}50%{transform:translate(0,-68px) rotate(0)}75%{transform:translate(-70px,-34px) rotate(-4deg)}100%{transform:translate(0,0) rotate(0)}}
+@keyframes sway{from{transform:rotate(-6deg) translateY(-6px)}to{transform:rotate(6deg) translateY(6px)}}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+.l-craft>svg{animation:hover 7s ease-in-out infinite alternate}
+.l-craft svg>ellipse:first-of-type{animation:flick .22s ease-in-out infinite}
+.parx svg{animation:bob 5s ease-in-out infinite alternate}
+.launch>svg{animation:rise 3.2s ease-in-out infinite alternate,jitter .12s linear infinite}
+.launch ellipse{animation:flick .16s ease-in-out infinite}
+.cruise>svg{animation:flyloop 11s linear infinite}
+.drift>svg{animation:orbit 18s linear infinite}
+.flyby>svg{transform-origin:50% 8%;animation:sway 3.6s ease-in-out infinite alternate}
+.l-stars circle:nth-child(odd){animation:tw 2.6s ease-in-out infinite alternate}
+.l-stars circle:nth-child(3n){animation:tw 4.1s ease-in-out infinite alternate-reverse}
+@supports (animation-timeline:view()){
+#work{view-timeline:--work block}
+.hero{view-timeline:--hero block}
+.l-stars,.l-earth,.l-craft,.l-word,.l-copy,.l-chute,.l-ring,.l-grid{animation-timing-function:linear;animation-fill-mode:both;animation-timeline:--hero;animation-range:contain 0% contain 100%}
+.l-stars{animation-name:stars}.l-earth{animation-name:earth}.l-craft{animation-name:craft}.l-word{animation-name:word}.l-chute{animation-name:chute}.l-ring{animation-name:ring}.l-grid{animation-name:grid}.l-copy{animation-name:lift;animation-range:contain 0% contain 55%}
+.reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+.par1{animation:par1 linear both;animation-timeline:view()}.par2{animation:par2 linear both;animation-timeline:view()}
+.trace{animation:draw linear both;animation-timeline:--exp;animation-range:contain 0% contain 100%}.exp{view-timeline:--exp block}
+.flyby{animation:descend linear both;animation-timeline:view()}
+.parx{animation:slide linear both;animation-timeline:view()}.spin{animation:spin linear both;animation-timeline:view()}
+.launch{animation:launch linear both;animation-timeline:--work}.cruise{animation:cruise linear both;animation-timeline:view()}.drift{animation:drift linear both;animation-timeline:view()}
+.card{animation:sink linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* ---- static-site additions ---- */
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+article h3.disp{font-size:clamp(38px,4vw,60px)!important;overflow-wrap:break-word}
+.skip{position:absolute;left:-999px;top:8px;background:#F5F7FA;color:#05070B;padding:10px 16px;z-index:100}
+.skip:focus{left:8px}
+a:focus-visible,button:focus-visible{outline:2px solid #7FB0FF;outline-offset:3px}
+.slot{border:1px dashed #334155;border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:#0A0E17;overflow:hidden;position:relative}
+.slot .eyebrow{margin:0;color:#8B95A7;line-height:1.8}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot:has(img){border-style:solid}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+@media (max-width:900px){
+  h1.disp,h2.disp,p.disp{font-size:clamp(40px,11vw,88px)!important}
+  h3.disp{font-size:clamp(28px,8vw,48px)!important}
+  .l-craft{opacity:.35;right:-10%!important;width:min(260px,60vw)!important}
+  .card{position:relative!important;top:auto!important;height:auto!important;margin-bottom:24px!important}
+  .launch,.parx{display:none}
+  section [style*="padding:140px 40px"],section [style*="padding:160px 40px"]{padding:96px 20px!important}
+  header > div{padding:16px 20px!important}
+  header nav{gap:16px!important}
+}
+
+.grid-bg{background-image:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px);background-size:32px 32px}
+td,th{padding:10px 14px;border-bottom:1px solid #1E293B;text-align:left;vertical-align:top}
