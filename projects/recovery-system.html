@@ -46,17 +46,18 @@
 .rec-flow-supply{animation:rec-show-supply 16s linear infinite}@keyframes rec-show-supply{0%,28%{opacity:.12}30%,94%{opacity:1}100%{opacity:.12}}
 .rec-flow-test{animation:rec-show-test 16s linear infinite}@keyframes rec-show-test{0%,41%{opacity:.12}43%,94%{opacity:1}100%{opacity:.12}}
 .rec-flow-field{animation:rec-show-field 16s linear infinite}@keyframes rec-show-field{0%,54%{opacity:.12}56%,94%{opacity:1}100%{opacity:.12}}
-.rec-flow-arrow-0{offset-path:path('M170 56V76H84V92');animation:rec-arrow-0 16s linear infinite}@keyframes rec-arrow-0{0%,3%{opacity:0;offset-distance:0%}3.5%{opacity:1;offset-distance:0%}14.5%{opacity:1;offset-distance:100%}15%,100%{opacity:0;offset-distance:100%}}
-.rec-flow-arrow-1{offset-path:path('M170 56V76H256V92');animation:rec-arrow-1 16s linear infinite}@keyframes rec-arrow-1{0%,3%{opacity:0;offset-distance:0%}3.5%{opacity:1;offset-distance:0%}14.5%{opacity:1;offset-distance:100%}15%,100%{opacity:0;offset-distance:100%}}
-.rec-flow-arrow-2{offset-path:path('M84 168V182H170V197');animation:rec-arrow-2 16s linear infinite}@keyframes rec-arrow-2{0%,18%{opacity:0;offset-distance:0%}18.5%{opacity:1;offset-distance:0%}29.5%{opacity:1;offset-distance:100%}30%,100%{opacity:0;offset-distance:100%}}
-.rec-flow-arrow-3{offset-path:path('M256 168V182H170V197');animation:rec-arrow-3 16s linear infinite}@keyframes rec-arrow-3{0%,18%{opacity:0;offset-distance:0%}18.5%{opacity:1;offset-distance:0%}29.5%{opacity:1;offset-distance:100%}30%,100%{opacity:0;offset-distance:100%}}
-.rec-flow-arrow-4{offset-path:path('M170 239V258');animation:rec-arrow-4 16s linear infinite}@keyframes rec-arrow-4{0%,33%{opacity:0;offset-distance:0%}33.5%{opacity:1;offset-distance:0%}42.5%{opacity:1;offset-distance:100%}43%,100%{opacity:0;offset-distance:100%}}
-.rec-flow-arrow-5{offset-path:path('M170 300V319');animation:rec-arrow-5 16s linear infinite}@keyframes rec-arrow-5{0%,46%{opacity:0;offset-distance:0%}46.5%{opacity:1;offset-distance:0%}55.5%{opacity:1;offset-distance:100%}56%,100%{opacity:0;offset-distance:100%}}
-.rec-flow-arrow{opacity:0;offset-rotate:auto;offset-anchor:50% 50%}
+/* Native SVG motion for connector 0 */
+/* Native SVG motion for connector 1 */
+/* Native SVG motion for connector 2 */
+/* Native SVG motion for connector 3 */
+/* Native SVG motion for connector 4 */
+/* Native SVG motion for connector 5 */
+.rec-flow-arrow{pointer-events:none}
 @media(prefers-reduced-motion:reduce){.rec-flow-arrow{display:none}.rec-flow-diagram g{opacity:1}}
 </style>
 <svg class="rec-flow-diagram" viewBox="0 0 340 380" role="img" aria-label="Recovery leadership: custom stitched 85 GSM ripstop nylon parachute and custom springs with FDM printed components; supplier coordination across India, college assembly and team ground testing, and field integration at IN-SPACe Grand Finale." style="display:block;width:100%;max-width:620px;height:auto;margin:0 auto">
-<g fill="none" stroke="#586E87" stroke-width="1.3"><path d="M170 56V76H84V92"/><path d="M170 56V76H256V92"/><path d="M84 168V182H170V197"/><path d="M256 168V182H170V197"/><path d="M170 239V258"/><path d="M170 300V319"/></g>
+<defs><marker id="rec-flow-tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8B95A7"/></marker></defs>
+<g fill="none" stroke="#586E87" stroke-width="1.3" marker-end="url(#rec-flow-tip)"><path d="M170 56V76H84V92"/><path d="M170 56V76H256V92"/><path d="M84 168V182H170V197"/><path d="M256 168V182H170V197"/><path d="M170 239V258"/><path d="M170 300V319"/></g>
 <g font-family="'JetBrains Mono',monospace" text-anchor="middle">
 <g class="rec-flow-lead"><rect x="84" y="8" width="172" height="48" rx="6" fill="#14243A" stroke="#7FB0FF"/><text x="170" y="25" fill="#7FB0FF" font-size="10.5" font-weight="600">RECOVERY SUBSYSTEM</text><text x="170" y="40" fill="#7FB0FF" font-size="10" font-weight="400">LEADERSHIP</text></g>
 <g class="rec-flow-chute"><rect x="4" y="92" width="160" height="76" rx="6" fill="#252117" stroke="#D8B66A"/><text x="84" y="110" fill="#D8B66A" font-size="10.5" font-weight="600">PARACHUTE</text><text x="84" y="125" fill="#B5BECC" font-size="10" font-weight="400">85 GSM ripstop nylon</text><text x="84" y="140" fill="#B5BECC" font-size="10" font-weight="400">Custom stitched</text><text x="84" y="155" fill="#B5BECC" font-size="10" font-weight="400">Parachute sizing</text></g>
@@ -65,12 +66,12 @@
 <g class="rec-flow-test"><rect x="35" y="258" width="270" height="42" rx="6" fill="#19212C" stroke="#D6DCE6"/><text x="170" y="275" fill="#D6DCE6" font-size="10.5" font-weight="600">ASSEMBLY &amp; TEAM TESTING</text><text x="170" y="290" fill="#B5BECC" font-size="10" font-weight="400">College integration · Ground tests</text></g>
 <g class="rec-flow-field"><rect x="35" y="319" width="270" height="42" rx="6" fill="#252117" stroke="#D8B66A"/><text x="170" y="336" fill="#D8B66A" font-size="10.5" font-weight="600">FIELD INTEGRATION</text><text x="170" y="351" fill="#B5BECC" font-size="10" font-weight="400">IN-SPACe Grand Finale</text></g>
 </g>
-<path class="rec-flow-arrow rec-flow-arrow-0" d="M-4 -3L1 0L-4 3" fill="none" stroke="#D8B66A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path class="rec-flow-arrow rec-flow-arrow-1" d="M-4 -3L1 0L-4 3" fill="none" stroke="#D8B66A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path class="rec-flow-arrow rec-flow-arrow-2" d="M-4 -3L1 0L-4 3" fill="none" stroke="#65B7AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path class="rec-flow-arrow rec-flow-arrow-3" d="M-4 -3L1 0L-4 3" fill="none" stroke="#65B7AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path class="rec-flow-arrow rec-flow-arrow-4" d="M-4 -3L1 0L-4 3" fill="none" stroke="#65B7AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path class="rec-flow-arrow rec-flow-arrow-5" d="M-4 -3L1 0L-4 3" fill="none" stroke="#65B7AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="rec-flow-arrow" opacity="0"><path d="M-13 -7L0 0L-13 7L-9 0Z" fill="#D8B66A" stroke="#F5F7FA" stroke-width="0.8"/><animateMotion dur="16s" repeatCount="indefinite" path="M170 56V76H84V92" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;0.03;0.15;1" calcMode="linear"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.03;0.034999999999999996;0.145;0.15;1"/></g>
+<g class="rec-flow-arrow" opacity="0"><path d="M-13 -7L0 0L-13 7L-9 0Z" fill="#D8B66A" stroke="#F5F7FA" stroke-width="0.8"/><animateMotion dur="16s" repeatCount="indefinite" path="M170 56V76H256V92" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;0.03;0.15;1" calcMode="linear"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.03;0.034999999999999996;0.145;0.15;1"/></g>
+<g class="rec-flow-arrow" opacity="0"><path d="M-13 -7L0 0L-13 7L-9 0Z" fill="#65B7AE" stroke="#F5F7FA" stroke-width="0.8"/><animateMotion dur="16s" repeatCount="indefinite" path="M84 168V182H170V197" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;0.18;0.3;1" calcMode="linear"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.185;0.295;0.3;1"/></g>
+<g class="rec-flow-arrow" opacity="0"><path d="M-13 -7L0 0L-13 7L-9 0Z" fill="#65B7AE" stroke="#F5F7FA" stroke-width="0.8"/><animateMotion dur="16s" repeatCount="indefinite" path="M256 168V182H170V197" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;0.18;0.3;1" calcMode="linear"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.185;0.295;0.3;1"/></g>
+<g class="rec-flow-arrow" opacity="0"><path d="M-13 -7L0 0L-13 7L-9 0Z" fill="#65B7AE" stroke="#F5F7FA" stroke-width="0.8"/><animateMotion dur="16s" repeatCount="indefinite" path="M170 239V258" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;0.33;0.43;1" calcMode="linear"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.33;0.335;0.425;0.43;1"/></g>
+<g class="rec-flow-arrow" opacity="0"><path d="M-13 -7L0 0L-13 7L-9 0Z" fill="#65B7AE" stroke="#F5F7FA" stroke-width="0.8"/><animateMotion dur="16s" repeatCount="indefinite" path="M170 300V319" rotate="auto" keyPoints="0;0;1;1" keyTimes="0;0.46;0.56;1" calcMode="linear"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.465;0.555;0.56;1"/></g>
 </svg>
 <div style="display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid #334155;padding-top:20px;margin-top:12px">
 <div style="flex:1 1 130px"><p class="eyebrow" style="margin:0 0 6px">Vehicle mass</p><p class="disp" style="margin:0;font-size:40px;color:#D6DCE6">12.5 kg</p></div>
