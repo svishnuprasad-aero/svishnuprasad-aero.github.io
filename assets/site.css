@@ -49,7 +49,7 @@ a{color:#F3F1EC;text-decoration:none}a:hover{color:#8BE0E4}
 .l-stars{animation-name:stars}.l-earth{animation-name:earth}.l-craft{animation-name:craft}.l-word{animation-name:word}.l-chute{animation-name:chute}.l-ring{animation-name:ring}.l-grid{animation-name:grid}.l-copy{animation-name:lift;animation-range:contain 0% contain 55%}
 .reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
 .par1{animation:par1 linear both;animation-timeline:view()}.par2{animation:par2 linear both;animation-timeline:view()}
-.trace{animation:draw linear both;animation-timeline:--exp;animation-range:contain 0% contain 100%}.exp{view-timeline:--exp block}
+.trace{animation:draw linear both;animation-timeline:--exp;animation-range:entry 50% exit 50%}.exp{view-timeline:--exp block}
 .flyby{animation:descend linear both;animation-timeline:view()}
 .parx{animation:slide linear both;animation-timeline:view()}.spin{animation:spin linear both;animation-timeline:view()}
 .launch{animation:launch linear both;animation-timeline:--work}.cruise{animation:cruise linear both;animation-timeline:view()}.drift{animation:drift linear both;animation-timeline:view()}
