@@ -1,7 +1,7 @@
 body{margin:0;background:#050608}
-a{color:#F3F1EC;text-decoration:none}a:hover{color:#8AA6AA}
+a{color:#FFFFFF;text-decoration:none}a:hover{color:#8AA6AA}
 .disp{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;line-height:.92}
-.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8E8A82}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#FFFFFF}
 .arrow{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid currentColor}
 .glass{background:rgba(12,14,18,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(142,138,130,.18)}
 @keyframes stars{to{transform:translateY(160px)}}
@@ -137,18 +137,23 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:clamp(100.8p
   .l-copy{bottom:max(40px,7vh)!important}
   .l-copy>div{padding-inline:clamp(20px,11vw,40px)!important}
   .l-copy .eyebrow{font-size:12px!important;letter-spacing:.18em!important;margin:0 0 20px!important;white-space:normal}
-  .l-copy h1{font-size:clamp(36px,11vw,88px)!important;line-height:.92!important;max-width:100%!important;overflow-wrap:normal!important;color:#F5F7FA!important}
+  .l-copy h1{font-size:clamp(36px,11vw,88px)!important;line-height:.92!important;max-width:100%!important;overflow-wrap:normal!important;color:#FFFFFF!important}
   .l-copy h1 .hero-line{display:block}
   .l-copy>div>div{margin-top:32px!important;gap:32px!important;flex-direction:column;align-items:flex-start!important}
-  .l-copy>div>div>p{font-size:16px!important;line-height:1.6!important;color:#F5F7FA!important}
+  .l-copy>div>div>p{font-size:16px!important;line-height:1.6!important;color:#FFFFFF!important}
   .l-copy>div>div>div{gap:32px!important;flex-direction:column;align-items:flex-start}
   main>section.hero{padding-inline:0!important}
-  .l-copy a.arrow{font-size:13px!important;min-height:44px!important;color:#F5F7FA!important}
+  .l-copy a.arrow{font-size:13px!important;min-height:44px!important;color:#FFFFFF!important}
 }
 
 /* mobile: tighten vertical gaps */
 @media (max-width:900px){
-  .hero{height:calc(100vh + 240px)!important}
+  .hero{height:calc(100vh + 480px)!important}
+  #top + section{margin-top:0!important}
+  #top + section>div>div:first-child{transform:none!important}
+  @supports (animation-timeline:view()){
+    .hero .l-copy{animation-range:contain 10% contain 80%}
+  }
   main>section>div[style*="padding:0 40px 140px"]{padding-bottom:48px!important}
   section [style*="padding:140px 40px"],section [style*="padding:160px 40px"]{padding:56px 20px!important}
   #experience{margin-top:32px!important}
