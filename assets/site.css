@@ -134,12 +134,12 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:clamp(100.8p
 
 /* mobile hero tidy */
 @media (max-width:900px){
-  .l-copy{bottom:max(24px,26vh)!important}
+  .l-copy{bottom:max(24px,27vh)!important}
   .l-copy>div{padding-inline:20px!important}
-  .l-copy .eyebrow{font-size:10px!important;letter-spacing:.12em!important;margin:0 0 14px!important;white-space:normal}
-  .l-copy h1{font-size:clamp(34px,10vw,76px)!important;line-height:.98!important;max-width:100%!important;overflow-wrap:normal!important}
+  .l-copy .eyebrow{font-size:11px!important;letter-spacing:.12em!important;margin:0 0 14px!important;white-space:normal}
+  .l-copy h1{font-size:clamp(36px,11.5vw,84px)!important;line-height:.96!important;max-width:100%!important;overflow-wrap:normal!important}
   .l-copy>div>div{margin-top:20px!important;gap:20px!important;flex-direction:column;align-items:flex-start!important}
-  .l-copy>div>div>p{font-size:15px!important;line-height:1.5!important}
+  .l-copy>div>div>p{font-size:17px!important;line-height:1.55!important}
   .l-copy>div>div>div{gap:12px 28px!important;flex-wrap:wrap}
   main>section.hero{padding-inline:0!important}
   .l-copy a.arrow{font-size:12px!important;min-height:0!important;padding-bottom:8px!important}
