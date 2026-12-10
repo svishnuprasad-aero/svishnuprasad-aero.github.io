@@ -160,3 +160,4 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:clamp(100.8p
   #work>div{padding-top:64px!important}
   .exp [style*="top:140px"]{top:96px!important}
 }
+@media (max-width:900px){#contact a.arrow{font-size:12px!important;letter-spacing:.06em!important}}
