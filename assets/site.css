@@ -16,7 +16,7 @@ a{color:#F3F1EC;text-decoration:none}a:hover{color:#8BE0E4}
 @keyframes up{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
 @keyframes par1{from{transform:translateY(80px)}to{transform:translateY(-80px)}}
 @keyframes par2{from{transform:translateY(180px)}to{transform:translateY(-180px)}}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes draw{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes slide{from{transform:translateX(220px)}to{transform:translateX(-160px)}}
 @keyframes spin{from{transform:rotate(0)}to{transform:rotate(140deg)}}
 @keyframes launch{from{transform:translateY(120px)}to{transform:translateY(-260px)}}
