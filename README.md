@@ -22,8 +22,6 @@ Every dashed box on the site is waiting for a file with a fixed name. Upload a f
 | `assets/img/recovery-prototype.jpg` | Recovery case study |
 | `assets/img/gyro-rig.jpg` | Gyroscope card + case study |
 | `assets/img/gyro-plot.jpg` | Gyroscope case study (predicted vs actual) |
-| `assets/img/uav-render.jpg` | UAV card + case study (Fusion 360 render) |
-| `assets/img/uav-cfd.jpg` | UAV case study (Fluent contour) |
 | `assets/img/cert-degree.jpg` | Certifications: B.E. degree |
 | `assets/img/cert-inspace.jpg` | Certifications: IN-SPACe Grand Finale |
 | `assets/img/cert-connectnext.jpg` | Certifications: Dassault ConnectNext |
@@ -45,9 +43,9 @@ Open the page on github.com (for example `index.html`), click the pencil icon, u
 | Recovery system | `projects/recovery-system.html` |
 | Coaxial spring | `projects/coaxial-spring.html` |
 | Gyroscope + ML | `projects/gyroscope-ml.html` |
-| UAV wing | `projects/uav-wing.html` |
 | DFM & RFQ practice | `practice.html` |
 | All colours, fonts, motion | `assets/site.css` |
+| "Page not found" page | `404.html` |
 
 ## Adding later
 
@@ -55,7 +53,15 @@ Open the page on github.com (for example `index.html`), click the pencil icon, u
 - **GitHub link:** in `index.html`, find the Instagram link in the Contact section and add a line below it in the same style.
 - **A new project:** copy one of the files in `projects/`, rename it, edit the text, and copy one project card block in `index.html` (search for `<article class="card"`) to link to it.
 
+## Sharing and search
+
+- `assets/og-image.png` is the preview card shown when the site is shared on LinkedIn, WhatsApp, Slack and similar. Every page points to it. To change it, replace the file with another 1200 × 630 image of the same name.
+- `sitemap.xml` and `robots.txt` help search engines find every page. When you add a new page, add a `<url>` line for it in `sitemap.xml`, and copy the block of `og:` tags and the `canonical` link from an existing page, changing the address to the new page.
+- Each case study ends with a **Next** link, in a loop: recovery → coaxial spring → gyroscope → DFM & RFQ → recovery. A new case study needs to be slotted into that loop.
+
 ## Notes
+
+- The certifications section is hidden in `index.html` (search for `CERTIFICATIONS HIDDEN`), and the UAV wing case study is unpublished; its images are still in `assets/img/`.
 
 - Motion: the hardware drifts, hovers and flies on every modern browser. The scroll-linked layers (parallax, stacking cards dimming, the timeline drawing itself) use CSS scroll-driven animations, which run in Chrome, Edge and other browsers that support them. Browsers that don't yet show the same page without those scroll effects. Anyone with "reduce motion" switched on gets a still page.
 - Confidential work (Imaginarium, DRDO–DEBEL, Fictiv customer data) is described at process level only, as agreed.

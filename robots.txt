@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://svishnuprasad-aero.github.io/sitemap.xml
