@@ -180,3 +180,38 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:clamp(100.8p
 @media(prefers-reduced-motion:reduce){
   .l-jet{animation:none;opacity:.65;transform:translate3d(var(--jet-rest-x),var(--jet-rest-y),0)}
 }
+
+/* ── Large-screen scaling ─────────────────────────────────────────────
+   --z is set by a tiny script in each page's <head>:
+   z = min(viewport width / 1600, viewport height / 1000), kept between 1 and 2.4.
+   Laptops and 1440p-or-smaller-height screens stay at 1 (unchanged);
+   1440p, ultrawide and 4K screens scale the content blocks up evenly,
+   so the layout keeps its proportions on any screen shape.
+   Only the centred content wrappers are zoomed, never the full-screen
+   backgrounds, because zoom would also scale their 100vh heights. */
+[style*="max-width:1360px"],[style*="max-width:1280px"]{zoom:var(--z,1)}
+
+/* Hero text sits above the planet horizon on every aspect ratio
+   (the horizon lands at roughly 75% of the screen height). */
+@media (min-width:901px){
+  .hero .l-copy{bottom:max(96px,calc(25vh + 40px))!important}
+}
+
+/* SR-71 flyby: the path follows the drawing's own 27° nose angle on every
+   screen shape, so the jet never looks like it is sliding sideways,
+   and it always leaves through the top-left before fading. */
+.l-jet{
+  --jw:calc(clamp(420px,48vw,720px) * var(--z,1));
+  --jet-dx:calc(111vw + var(--jw));
+  --jet-start-y:min(82vh,calc(var(--jet-dx) * .516 - var(--jw) * .667 - 24px));
+  width:var(--jw);
+}
+@keyframes jetfly{
+  0%{transform:translate3d(103vw,var(--jet-start-y),0);opacity:0}
+  5%{opacity:1}
+  49%{opacity:1}
+  54%,100%{transform:translate3d(calc(-8vw - var(--jw)),calc(var(--jet-start-y) - var(--jet-dx) * .516),0);opacity:0}
+}
+@media(max-width:900px){
+  .l-jet{--jw:clamp(270px,82vw,500px);--jet-start-y:min(68vh,calc(var(--jet-dx) * .516 - var(--jw) * .667 - 24px))}
+}
