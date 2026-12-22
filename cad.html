@@ -20,19 +20,19 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222-fixes">
+<link rel="stylesheet" href="assets/site.css?v=20261222-palette-a">
 <script>(function(){var r=document.documentElement;function s(){var z=Math.min(innerWidth/1440,innerHeight/800);r.style.setProperty("--z",Math.max(1,Math.min(2.6,z)).toFixed(3))}s();addEventListener("resize",s)})()</script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
 .cad-sec{max-width:1280px;margin:0 auto;padding:56px 40px;box-sizing:border-box}
-.cad-eye{margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#CFA06C;text-transform:uppercase}
-.cad-h{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(44px,6vw,72px);line-height:.95;text-transform:uppercase;color:#FFFFFF}
-.cad-lead{margin:16px 0 0;font-size:19px;line-height:1.6;color:#CFCAC0;max-width:720px}
+.cad-eye{margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#C9A26B;text-transform:uppercase}
+.cad-h{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(44px,6vw,72px);line-height:.95;text-transform:uppercase;color:#F3F1EC}
+.cad-lead{margin:16px 0 0;font-size:19px;line-height:1.6;color:#C9C5BC;max-width:720px}
 .cad-figs{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border:1px solid #23262C;border-radius:4px;overflow:hidden}
 .cad-figs div{padding:16px 18px;border-right:1px solid #23262C;border-bottom:1px solid #23262C;margin:-1px -1px 0 0}
 .cad-figs dt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8A82;text-transform:uppercase}
-.cad-figs dd{margin:6px 0 0;font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:600;line-height:1.05;color:#FFFFFF}
-.cad-figs dd small{display:block;margin-top:4px;font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:#CFCAC0}
+.cad-figs dd{margin:6px 0 0;font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:600;line-height:1.05;color:#F3F1EC}
+.cad-figs dd small{display:block;margin-top:4px;font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:#C9C5BC}
 .cad-media{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px}
 .cad-view{flex:3 1 520px;min-width:0;position:relative;border:1px solid #23262C;border-radius:4px;background:radial-gradient(120% 90% at 50% 20%,#1A1E24 0%,#0C0E12 70%)}
 .cad-view model-viewer{width:100%;height:440px;--poster-color:transparent;background:transparent}
@@ -42,30 +42,30 @@
 .cad-gal a.wide{grid-column:1 / -1}
 .cad-gal img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover}
 .cad-gal a.wide img{aspect-ratio:auto;object-fit:contain}
-.cad-gal figcaption{padding:8px 10px;background:#0C0E12;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:#CFCAC0}
+.cad-gal figcaption{padding:8px 10px;background:#0C0E12;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:#C9C5BC}
 .cad-body{margin-top:32px;display:flex;flex-wrap:wrap;gap:40px}
 .cad-body>div{flex:1 1 440px;min-width:0}
 .cad-body>div:only-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;align-items:start}
 .cad-body>div:only-child>*{grid-column:1}
 .cad-body>div:only-child>.cad-draw{grid-column:2;grid-row:1 / span 6;margin-top:0}
 @media(max-width:880px){.cad-body>div:only-child{display:block}.cad-body>div:only-child>.cad-draw{margin-top:16px}}
-.cad-sub{margin:0 0 14px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#CFA06C}
-.cad-list{margin:0;padding-left:20px;color:#CFCAC0;display:flex;flex-direction:column;gap:12px}
-.cad-list strong{color:#FFFFFF;font-weight:500}
+.cad-sub{margin:0 0 14px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#C9A26B}
+.cad-list{margin:0;padding-left:20px;color:#C9C5BC;display:flex;flex-direction:column;gap:12px}
+.cad-list strong{color:#F3F1EC;font-weight:500}
 .cad-dl{display:flex;flex-direction:column;gap:10px}
-.cad-dl a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:12px 16px;border:1px solid #23262C;border-radius:4px;color:#FFFFFF;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;text-decoration:none}
-.cad-dl a:hover{border-color:#CFA06C;color:#CFA06C}
+.cad-dl a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:12px 16px;border:1px solid #23262C;border-radius:4px;color:#F3F1EC;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;text-decoration:none}
+.cad-dl a:hover{border-color:#C9A26B;color:#C9A26B}
 .cad-dl a span{color:#8E8A82;font-size:12px;white-space:nowrap}
 .cad-draw{margin-top:16px;display:block;border:1px solid #23262C;border-radius:4px;overflow:hidden;background:#FFFFFF}
 .cad-draw img{display:block;width:100%;height:auto}
-.cad-note{margin-top:28px;padding:20px 24px;border:1px solid #23262C;border-left:2px solid #CFA06C;border-radius:4px;color:#CFCAC0;max-width:880px}
+.cad-note{margin-top:28px;padding:20px 24px;border:1px solid #23262C;border-left:2px solid #C9A26B;border-radius:4px;color:#C9C5BC;max-width:880px}
 .cad-jump{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
-.cad-jump a{padding:10px 14px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border:1px solid #23262C;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:#FFFFFF;text-decoration:none;text-transform:uppercase}
-.cad-jump a:hover{border-color:#CFA06C;color:#CFA06C}
+.cad-jump a{padding:10px 14px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border:1px solid #23262C;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:#F3F1EC;text-decoration:none;text-transform:uppercase}
+.cad-jump a:hover{border-color:#C9A26B;color:#C9A26B}
 .cad-pair{border:1px solid #2E3238;border-radius:8px;margin-top:8px}
 .cad-pair-head{padding:28px 32px;border-bottom:1px solid #23262C;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline}
-.cad-flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#CFCAC0}
-.cad-flow b{font-weight:500;color:#FFFFFF;padding:6px 10px;border:1px solid #23262C;border-radius:4px}
+.cad-flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#C9C5BC}
+.cad-flow b{font-weight:500;color:#F3F1EC;padding:6px 10px;border:1px solid #23262C;border-radius:4px}
 .cad-pair .cad-sec{padding:40px 32px}
 .cad-pair .cad-sec+.cad-sec{border-top:1px dashed #2E3238}
 .cad-rule{height:1px;background:#23262C;max-width:1200px;margin:0 auto}
@@ -84,7 +84,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="grid-bg" style="min-height:100vh;color:#F3F1EC;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;background-color:#050608">
 <header style="max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-bottom:1px solid #23262C">
-<a href="index.html#cad" style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#CFCAC0">← HOME</a>
+<a href="index.html#cad" style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#C9C5BC">← HOME</a>
 <a href="index.html" class="disp" style="font-size:24px;letter-spacing:.06em">S. Vishnu Prasad</a>
 </header>
 <main id="main">
@@ -145,7 +145,7 @@
 <div class="cad-pair-head">
 <div style="flex:1 1 420px;min-width:0">
 <p class="cad-eye">02 + 03 · From part to production</p>
-<p style="margin:0;font-size:19px;line-height:1.6;color:#FFFFFF">I designed a UAV motor mount, then designed the jig that drills it in batches on a basic drill press.</p>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#F3F1EC">I designed a UAV motor mount, then designed the jig that drills it in batches on a basic drill press.</p>
 </div>
 <div class="cad-flow" aria-label="Design chain"><b>Motor mount</b><span aria-hidden="true">→</span><b>Machined blank</b><span aria-hidden="true">→</span><b>Drill jig</b><span aria-hidden="true">→</span><b>Finished part</b></div>
 </div>
