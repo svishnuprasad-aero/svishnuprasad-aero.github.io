@@ -314,3 +314,4 @@ header.glass>div{max-width:none!important;padding-left:calc(var(--hm) / var(--z,
 body:has(>.grid-bg){background-image:linear-gradient(rgba(142,138,130,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(142,138,130,.06) 1px,transparent 1px);background-size:32px 32px}
 body>.grid-bg{background-color:transparent!important;background-image:none!important}
 section .cruise,section .drift,section .flyby{z-index:-1}
+@media(max-width:600px){.l-jet{--jet-start-y:calc(min(68vh,calc(var(--jet-dx) * .516 - var(--jw) * .667 - 24px)) + 24vh)}}
