@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAD &amp; mechanical design — S. Vishnu Prasad</title>
+<meta name="description" content="CAD and mechanical design examples by S. Vishnu Prasad: a centrifugal pump, a UAV motor mount and its drill jig, and a snap-fit flight-controller case. 3D models, drawings and STEP files.">
+<meta property="og:title" content="CAD &amp; mechanical design — S. Vishnu Prasad">
+<meta property="og:description" content="A centrifugal pump, a UAV motor mount and its drill jig, and a snap-fit flight-controller case. 3D models, drawings and STEP files.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://svishnuprasad-aero.github.io/cad.html">
+<meta property="og:site_name" content="S. Vishnu Prasad">
+<meta property="og:image" content="https://svishnuprasad-aero.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="S. Vishnu Prasad, aerospace engineer: Engineering beyond boundaries.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://svishnuprasad-aero.github.io/cad.html">
+<meta name="theme-color" content="#050608">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=20261222-cad3">
+<script>(function(){var r=document.documentElement;function s(){var z=Math.min(innerWidth/1440,innerHeight/800);r.style.setProperty("--z",Math.max(1,Math.min(2.6,z)).toFixed(3))}s();addEventListener("resize",s)})()</script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>
+.cad-sec{max-width:1280px;margin:0 auto;padding:56px 40px;box-sizing:border-box}
+.cad-eye{margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#CFA06C;text-transform:uppercase}
+.cad-h{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(44px,6vw,72px);line-height:.95;text-transform:uppercase;color:#FFFFFF}
+.cad-lead{margin:16px 0 0;font-size:19px;line-height:1.6;color:#CFCAC0;max-width:720px}
+.cad-figs{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border:1px solid #23262C;border-radius:4px;overflow:hidden}
+.cad-figs div{padding:16px 18px;border-right:1px solid #23262C;border-bottom:1px solid #23262C;margin:-1px -1px 0 0}
+.cad-figs dt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8A82;text-transform:uppercase}
+.cad-figs dd{margin:6px 0 0;font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:600;line-height:1.05;color:#FFFFFF}
+.cad-figs dd small{display:block;margin-top:4px;font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:#CFCAC0}
+.cad-media{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px}
+.cad-view{flex:3 1 520px;min-width:0;position:relative;border:1px solid #23262C;border-radius:4px;background:radial-gradient(120% 90% at 50% 20%,#1A1E24 0%,#0C0E12 70%)}
+.cad-view model-viewer{width:100%;height:440px;--poster-color:transparent;background:transparent}
+.cad-view p{position:absolute;left:14px;bottom:10px;margin:0;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8A82;pointer-events:none}
+.cad-gal{flex:2 1 320px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.cad-gal a{display:block;border:1px solid #23262C;border-radius:4px;overflow:hidden;background:#EEF0F2}
+.cad-gal a.wide{grid-column:1 / -1}
+.cad-gal img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover}
+.cad-gal a.wide img{aspect-ratio:auto;object-fit:contain}
+.cad-gal figcaption{padding:8px 10px;background:#0C0E12;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:#CFCAC0}
+.cad-body{margin-top:32px;display:flex;flex-wrap:wrap;gap:40px}
+.cad-body>div{flex:1 1 440px;min-width:0}
+.cad-sub{margin:0 0 14px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#CFA06C}
+.cad-list{margin:0;padding-left:20px;color:#CFCAC0;display:flex;flex-direction:column;gap:12px}
+.cad-list strong{color:#FFFFFF;font-weight:500}
+.cad-dl{display:flex;flex-direction:column;gap:10px}
+.cad-dl a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:12px 16px;border:1px solid #23262C;border-radius:4px;color:#FFFFFF;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;text-decoration:none}
+.cad-dl a:hover{border-color:#CFA06C;color:#CFA06C}
+.cad-dl a span{color:#8E8A82;font-size:12px;white-space:nowrap}
+.cad-draw{margin-top:16px;display:block;border:1px solid #23262C;border-radius:4px;overflow:hidden;background:#FFFFFF}
+.cad-draw img{display:block;width:100%;height:auto}
+.cad-note{margin-top:28px;padding:20px 24px;border:1px solid #23262C;border-left:2px solid #CFA06C;border-radius:4px;color:#CFCAC0;max-width:880px}
+.cad-jump{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.cad-jump a{padding:10px 14px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border:1px solid #23262C;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:#FFFFFF;text-decoration:none;text-transform:uppercase}
+.cad-jump a:hover{border-color:#CFA06C;color:#CFA06C}
+.cad-pair{border:1px solid #2E3238;border-radius:8px;margin-top:8px}
+.cad-pair-head{padding:28px 32px;border-bottom:1px solid #23262C;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline}
+.cad-flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#CFCAC0}
+.cad-flow b{font-weight:500;color:#FFFFFF;padding:6px 10px;border:1px solid #23262C;border-radius:4px}
+.cad-pair .cad-sec{padding:40px 32px}
+.cad-pair .cad-sec+.cad-sec{border-top:1px dashed #2E3238}
+.cad-rule{height:1px;background:#23262C;max-width:1200px;margin:0 auto}
+@media(max-width:700px){
+  .cad-sec{padding:40px 20px}
+  .cad-pair .cad-sec{padding:32px 16px}
+  .cad-pair-head{padding:24px 16px}
+  .cad-view model-viewer{height:320px}
+  .cad-lead{font-size:17px}
+  .cad-figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cad-figs dd{font-size:22px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grid-bg" style="min-height:100vh;color:#F3F1EC;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;background-color:#050608">
+<header style="max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-bottom:1px solid #23262C">
+<a href="index.html#cad" style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#CFCAC0">← HOME</a>
+<a href="index.html" class="disp" style="font-size:24px;letter-spacing:.06em">S. Vishnu Prasad</a>
+</header>
+<main id="main">
+
+<section class="cad-sec" style="max-width:1280px;padding-top:64px">
+<p class="cad-eye">CAD &amp; mechanical design</p>
+<h1 class="cad-h" style="font-size:clamp(52px,8vw,104px)">Designed, checked,<br>ready to make.</h1>
+<p class="cad-lead">Four complete pieces, each taken from a real requirement to a model, the calculations behind it and the drawings or files needed to make it. Spin the 3D models, look through the drawings, or download the STEP files and open them in your own CAD tool.</p>
+<div class="cad-note">These are example projects I built to show what I can do in CAD and design engineering. My professional work includes similar projects that I can't share because of NDAs. I work in SolidWorks, FreeCAD, Rhino and other tools, whichever the project needs.</div>
+<nav class="cad-jump" aria-label="Projects on this page">
+<a href="#pump">01 Centrifugal pump</a><a href="#motor-mount">02 UAV motor mount</a><a href="#drill-jig">03 Drill jig</a><a href="#fc-case">04 Flight-controller case</a>
+</nav>
+</section>
+
+<div class="cad-rule"></div>
+
+<!-- 01 PUMP -->
+<section id="pump" class="cad-sec" style="max-width:1280px">
+<p class="cad-eye">01 · Fluid machinery · assembly</p>
+<h2 class="cad-h">End-suction centrifugal pump</h2>
+<p class="cad-lead">A complete small transfer pump, sized from its duty point: 20 m³/h at 20 m of head and 2900 rpm, pumping clean water. Hydraulics first, then the parts, the standard components and a full bill of materials.</p>
+<dl class="cad-figs">
+<div><dt>Duty point</dt><dd>20 m³/h · 20 m<small>2900 rpm, 2-pole motor at 50 Hz</small></dd></div>
+<div><dt>Specific speed</dt><dd>n<sub>q</sub> 22.9<small>Radial impeller, 2D blades</small></dd></div>
+<div><dt>Impeller</dt><dd>D2 130 mm<small>6 backward-curved blades, b2 9 mm</small></dd></div>
+<div><dt>Drive</dt><dd>2.2 kW<small>From 1.67 kW shaft power</small></dd></div>
+<div><dt>Bearing life</dt><dd>≈ 30,000 h<small>6204-2RS under ≈ 460 N thrust</small></dd></div>
+<div><dt>Assembly</dt><dd>0 clashes<small>15-line BOM to ISO / DIN / EN</small></dd></div>
+</dl>
+<div class="cad-media">
+<div class="cad-view">
+<model-viewer src="assets/cad/pump/model.glb" poster="assets/cad/pump/pump-assembly.webp" alt="3D model of the centrifugal pump assembly" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="35deg 70deg auto"></model-viewer>
+<p>DRAG TO ROTATE · SCROLL TO ZOOM</p>
+</div>
+<div class="cad-gal">
+<a class="wide" href="assets/cad/pump/pump-exploded-view.webp"><figure style="margin:0"><img src="assets/cad/pump/pump-exploded-view.webp" alt="Exploded view of the pump with numbered parts" loading="lazy" width="1600" height="1000"><figcaption>Exploded view, 15 items</figcaption></figure></a>
+<a href="assets/cad/pump/pump-section-view.webp"><figure style="margin:0"><img src="assets/cad/pump/pump-section-view.webp" alt="Section through the pump showing impeller, shaft and bearings" loading="lazy" width="1600" height="1200"><figcaption>Section</figcaption></figure></a>
+<a href="assets/cad/pump/impeller.webp"><figure style="margin:0"><img src="assets/cad/pump/impeller.webp" alt="Closed impeller" loading="lazy" width="1600" height="1200"><figcaption>Impeller</figcaption></figure></a>
+</div>
+</div>
+<div class="cad-body">
+<div>
+<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
+<ul class="cad-list">
+<li><strong>Hydraulics first.</strong> Tip speed, Wiesner slip and an assumed hydraulic efficiency of 0.82 set the impeller at D2 130 mm with a 9 mm outlet, giving the 20 m duty head.</li>
+<li><strong>Geometry you can build and check.</strong> Single-arc blades (β1 23.4° to β2 25°) and a 4-centre spiral volute ending in a 620 mm² throat and a conical diffuser.</li>
+<li><strong>Real materials and standard parts.</strong> Cast-iron casing and bracket, bronze impeller, stainless shaft. Bearings, mechanical seal, keys, circlip and fasteners are bought parts, each listed in the BOM with its standard.</li>
+<li><strong>Shaft and bearings checked.</strong> 7.24 N·m at 2.2 kW gives about 18 MPa of shear with the keyway. The front 6204 bearing reaches an L10 life of about 30,000 h.</li>
+<li><strong>Honest limits.</strong> This is first-pass textbook sizing with assumed efficiencies. The real pump curve would need a test or CFD.</li>
+</ul>
+</div>
+<div>
+<h3 class="cad-sub">FILES</h3>
+<div class="cad-dl">
+<a href="assets/cad/pump/centrifugal-pump-cad.zip" download>STEP files + bill of materials <span>ZIP · 1.2 MB</span></a>
+</div>
+<p style="margin:12px 0 0;font-size:14px;color:#8E8A82">Assembly, exploded and section models, the 5 made parts, 10 standard parts, and the BOM as a spreadsheet.</p>
+<a class="cad-draw" href="assets/cad/pump/volute-casing.webp" style="background:#EEF0F2"><img src="assets/cad/pump/volute-casing.webp" alt="Volute casing" loading="lazy" width="1600" height="1200"></a>
+</div>
+</div>
+</section>
+
+<div class="cad-rule"></div>
+
+<!-- 02 + 03 PAIR -->
+<section style="max-width:1280px;margin:0 auto;padding:56px 40px 0;box-sizing:border-box">
+<div class="cad-pair">
+<div class="cad-pair-head">
+<div style="flex:1 1 420px;min-width:0">
+<p class="cad-eye">02 + 03 · From part to production</p>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#FFFFFF">I designed a UAV motor mount, then designed the jig that drills it in batches on a basic drill press.</p>
+</div>
+<div class="cad-flow" aria-label="Design chain"><b>Motor mount</b><span aria-hidden="true">→</span><b>Machined blank</b><span aria-hidden="true">→</span><b>Drill jig</b><span aria-hidden="true">→</span><b>Finished part</b></div>
+</div>
+
+<!-- 02 MOTOR MOUNT -->
+<section id="motor-mount" class="cad-sec">
+<p class="cad-eye">02 · UAV · machined part</p>
+<h2 class="cad-h">UAV motor mount: solid vs pocketed</h2>
+<p class="cad-lead">A one-piece 6061-T6 clamp that fixes a Hobbywing X-Rotor M4006 motor to a 20 mm square carbon-fibre arm. Version B takes out 30 % of the mass and keeps its safety margins.</p>
+<dl class="cad-figs">
+<div><dt>Mass</dt><dd>150 → 105 g<small>−30 %, version A to B</small></dd></div>
+<div><dt>Design thrust</dt><dd>45.7 N<small>2 × the 2.33 kg datasheet thrust</small></dd></div>
+<div><dt>Flight loads</dt><dd>SF 139<small>Peak 1.99 MPa in version B</small></dd></div>
+<div><dt>Sizing case</dt><dd>SF 2.4<small>Clamp-bolt preload, version B</small></dd></div>
+<div><dt>Channel</dt><dd>20.1 <span style="font-size:18px">+0.05/0</span><small>Set by the preload check</small></dd></div>
+<div><dt>Make</dt><dd>3-axis CNC<small>6061-T6, ISO 2768-m</small></dd></div>
+</dl>
+<div class="cad-media">
+<div class="cad-view">
+<model-viewer src="assets/cad/motor-mount/model.glb" poster="assets/cad/motor-mount/motor-mount-b.webp" alt="3D model of the pocketed motor mount, version B" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.1" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="-30deg 60deg auto"></model-viewer>
+<p>VERSION B · DRAG TO ROTATE</p>
+</div>
+<div class="cad-gal">
+<a class="wide" href="assets/cad/motor-mount/motor-mount-stress-A-vs-B.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-stress-A-vs-B.webp" alt="Von Mises stress in version A and version B under design loads" loading="lazy" width="1600" height="695"><figcaption>FEA at design loads: A (left) vs B (right)</figcaption></figure></a>
+<a href="assets/cad/motor-mount/motor-mount-a.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-a.webp" alt="Version A, solid block" loading="lazy" width="1600" height="1200"><figcaption>A · solid, 149.6 g</figcaption></figure></a>
+<a href="assets/cad/motor-mount/motor-mount-b.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-b.webp" alt="Version B, pocketed" loading="lazy" width="1600" height="1200"><figcaption>B · pocketed, 104.8 g</figcaption></figure></a>
+</div>
+</div>
+<div class="cad-body">
+<div>
+<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
+<ul class="cad-list">
+<li><strong>Loads from the datasheet.</strong> 2331 g of thrust and 0.47 N·m of torque at full throttle on a 17-inch prop, doubled to cover hard landings.</li>
+<li><strong>FEA on both versions.</strong> Linear static, quadratic tetrahedra refined at the screw seats. Flight loads leave a safety factor above 100, so they don't size this part, and a hand check confirms the order of magnitude.</li>
+<li><strong>What does size it: clamp-bolt preload.</strong> Tightening the pinch bolts bends the walls inward until they grip the tube. A first draft with a 20.2 +0.1 channel reached SF 1.1. Tightening it to 20.1 +0.05 brings it to SF 2.0–2.4.</li>
+<li><strong>Drawn for the machine shop.</strong> Datums A, B and C, ISO 2768-m, and an operation-by-operation plan for a 3-axis mill, including tool reach and chatter limits.</li>
+</ul>
+</div>
+<div>
+<h3 class="cad-sub">FILES</h3>
+<div class="cad-dl">
+<a href="assets/cad/motor-mount/drawing-b.pdf">Drawing, version B <span>PDF · A3</span></a>
+<a href="assets/cad/motor-mount/drawing-a.pdf">Drawing, version A <span>PDF · A3</span></a>
+<a href="assets/cad/motor-mount/uav-motor-mount-cad.zip" download>STEP files A + B, both drawings <span>ZIP · 0.5 MB</span></a>
+</div>
+<a class="cad-draw" href="assets/cad/motor-mount/drawing-b.pdf"><img src="assets/cad/motor-mount/drawing-b.webp" alt="Engineering drawing MM-002-B, UAV motor mount version B" loading="lazy" width="1700" height="1203"></a>
+</div>
+</div>
+</section>
+
+<!-- 03 DRILL JIG -->
+<section id="drill-jig" class="cad-sec">
+<p class="cad-eye">03 · Manufacturing · fixture design</p>
+<h2 class="cad-h">Drill jig for the motor mount</h2>
+<p class="cad-lead">Drills the motor holes and clamp-bolt holes in a batch of machined mount blanks on an ordinary drill press, with no measuring per part. Load, lock, drill, done.</p>
+<dl class="cad-figs">
+<div><dt>Location</dt><dd>3-2-1<small>On the part's own datums A, C, B</small></dd></div>
+<div><dt>Holes per part</dt><dd>8<small>4 × Ø3.4 motor, 4 pinch holes</small></dd></div>
+<div><dt>Bushings</dt><dd>DIN 179<small>2 mm chip gap at every hole</small></dd></div>
+<div><dt>Clamp</dt><dd>Own design<small>Over-centre, locks 3° past dead centre</small></dd></div>
+<div><dt>Clamp stroke</dt><dd>4.72 mm<small>Part slides in freely when open</small></dd></div>
+<div><dt>Assembly</dt><dd>0 clashes<small>36 solids, full travel checked</small></dd></div>
+</dl>
+<div class="cad-media">
+<div class="cad-view">
+<model-viewer src="assets/cad/drill-jig/model.glb" poster="assets/cad/drill-jig/drill-jig-render-closed.webp" alt="3D model of the drill jig assembly" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.1" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="30deg 70deg auto"></model-viewer>
+<p>DRAG TO ROTATE · SCROLL TO ZOOM</p>
+</div>
+<div class="cad-gal">
+<a class="wide" href="assets/cad/drill-jig/drill-jig-load-and-lock.webp"><figure style="margin:0"><img src="assets/cad/drill-jig/drill-jig-load-and-lock.webp" alt="Two steps: load the blank with the handle up, then lock with the handle down" loading="lazy" width="1600" height="949"><figcaption>Load, then lock</figcaption></figure></a>
+<a class="wide" href="assets/cad/drill-jig/drill-jig-overcentre.webp"><figure style="margin:0"><img src="assets/cad/drill-jig/drill-jig-overcentre.webp" alt="Graphs of pad travel and closing moment against handle angle, showing the lock past dead centre" loading="lazy" width="1600" height="587"><figcaption>Over-centre check: the lock can't be back-driven</figcaption></figure></a>
+</div>
+</div>
+<div class="cad-body">
+<div>
+<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
+<ul class="cad-list">
+<li><strong>No stack-up.</strong> The jig is built in the part's own drawing frame, so every jig dimension is a drawing dimension.</li>
+<li><strong>Datums chosen on purpose.</strong> The motor seat is primary (3 ground pads), the long side face secondary (2 pins, 63 mm apart, to control rotation), and the end face tertiary (1 pin).</li>
+<li><strong>Thrust goes somewhere solid.</strong> Each hole is drilled so the drill pushes away from the locator it must be square to, and a rigid backstop takes the load in every case.</li>
+<li><strong>A clamp designed from scratch.</strong> A straight-line slider-crank toggle with a 12 mm crank and 30 mm link. Locked 3° past dead centre, load on the pad only presses the handle harder onto its stop, so drilling can't open it.</li>
+<li><strong>Checked through its whole motion.</strong> No clashes at any handle angle, while sliding the part in, or while lifting it onto the pads.</li>
+</ul>
+</div>
+<div>
+<h3 class="cad-sub">FILES</h3>
+<div class="cad-dl">
+<a href="assets/cad/drill-jig/drawing.pdf">Assembly drawing, 2 sheets <span>PDF · A3</span></a>
+<a href="assets/cad/drill-jig/drill-jig-cad.zip" download>STEP files: assembly, parts, blank <span>ZIP · 1.6 MB</span></a>
+</div>
+<a class="cad-draw" href="assets/cad/drill-jig/drawing.pdf"><img src="assets/cad/drill-jig/drawing.webp" alt="Assembly drawing JIG-003, drill jig for MM-002-B" loading="lazy" width="1700" height="1203"></a>
+</div>
+</div>
+</section>
+</div>
+</section>
+
+<div class="cad-rule" style="margin-top:56px"></div>
+
+<!-- 04 FC CASE -->
+<section id="fc-case" class="cad-sec" style="max-width:1280px">
+<p class="cad-eye">04 · Electronics enclosure · 3D printing</p>
+<h2 class="cad-h">Snap-fit flight-controller case</h2>
+<p class="cad-lead">A two-part PETG case for a Matek H743-SLIM flight controller. It clicks shut, opens with a screwdriver and prints with no supports.</p>
+<dl class="cad-figs">
+<div><dt>Snap fit</dt><dd>4 hooks<small>Cantilever beams in the base walls</small></dd></div>
+<div><dt>Hook strain</dt><dd>0.85 %<small>vs 1.1 % allowed across layers</small></dd></div>
+<div><dt>Forces</dt><dd>8 N / 13.8 N<small>To close / to open</small></dd></div>
+<div><dt>Print</dt><dd>54 min · 15.6 g<small>PETG, Prusa MK4</small></dd></div>
+<div><dt>Supports</dt><dd>None<small>Both parts, as oriented</small></dd></div>
+<div><dt>Board fit</dt><dd>30.5 mm<small>Mounting pattern, M3 stack</small></dd></div>
+</dl>
+<div class="cad-media">
+<div class="cad-view">
+<model-viewer src="assets/cad/fc-case/model.glb" poster="assets/cad/fc-case/fc-case-assembly.webp" alt="3D model of the flight-controller case, base and lid" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="30deg 60deg auto"></model-viewer>
+<p>DRAG TO ROTATE · SCROLL TO ZOOM</p>
+</div>
+<div class="cad-gal">
+<a class="wide" href="assets/cad/fc-case/print-plate.webp"><figure style="margin:0"><img src="assets/cad/fc-case/print-plate.webp" alt="Base and lid laid out on the print plate" loading="lazy" width="1600" height="1200" style="aspect-ratio:16 / 10;object-fit:cover"><figcaption>Print plate: both parts, no supports</figcaption></figure></a>
+<a class="wide" href="assets/cad/fc-case/fc-case-assembly.webp"><figure style="margin:0"><img src="assets/cad/fc-case/fc-case-assembly.webp" alt="Assembled case with vents and connector notches" loading="lazy" width="1600" height="1200" style="aspect-ratio:16 / 10;object-fit:cover"><figcaption>Assembled</figcaption></figure></a>
+</div>
+</div>
+<div class="cad-body">
+<div>
+<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
+<ul class="cad-list">
+<li><strong>Sized for the weak direction.</strong> The hooks stand along the print's Z axis, so they bend across the layer lines. The allowable strain is a third of PETG's cross-layer break strain, which leaves room for repeated opening.</li>
+<li><strong>Releasable by design.</strong> The 45° retention face is the steepest that prints without support, so the lid comes off with a screwdriver through the windows.</li>
+<li><strong>Design for FDM.</strong> Overhangs of 45° or less, bridges of 5 mm or less, a 1.2 mm minimum wall, and both parts checked in their print orientation.</li>
+<li><strong>Insertion simulated.</strong> The lid steps down in 0.25 mm increments: each lip deflects to 0.6 mm and seats again, with no clash at any step.</li>
+<li><strong>Sliced for real.</strong> PrusaSlicer with Prusa's stock MK4 profile gives 54 minutes and 15.6 g, which matches a hand check of the solid volume.</li>
+</ul>
+</div>
+<div>
+<h3 class="cad-sub">FILES</h3>
+<div class="cad-dl">
+<a href="assets/cad/fc-case/drawing.pdf">Drawing, 2 sheets <span>PDF · A3</span></a>
+<a href="assets/cad/fc-case/fc-case-cad.zip" download>STEP files + print plate (3MF) <span>ZIP · 0.6 MB</span></a>
+</div>
+<a class="cad-draw" href="assets/cad/fc-case/drawing.pdf"><img src="assets/cad/fc-case/drawing.webp" alt="Engineering drawing FCC-004, flight-controller case base" loading="lazy" width="1700" height="1203"></a>
+</div>
+</div>
+</section>
+
+<div class="cad-rule"></div>
+
+<section class="cad-sec" style="max-width:1280px;padding-bottom:96px">
+<p class="cad-eye">Work with me</p>
+<p class="cad-h" style="font-size:clamp(40px,5vw,64px)">Need a part designed?</p>
+<p class="cad-lead">From concept and calculations to drawings, CNC or 3D-printing files. I work in SolidWorks, FreeCAD, Rhino and other tools, whichever the project needs.</p>
+<div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:24px 40px">
+<a href="index.html#contact" class="arrow">Contact me →</a>
+<a href="index.html#work" class="arrow">Case studies →</a>
+</div>
+</section>
+
+</main>
+</div>
+<script>
+// Respect "reduce motion": stop the models auto-rotating.
+(function(){var m=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');function set(){document.querySelectorAll('model-viewer').forEach(function(v){if(m&&m.matches){v.removeAttribute('auto-rotate')}else{v.setAttribute('auto-rotate','')}})}set();if(m&&m.addEventListener)m.addEventListener('change',set)})();
+</script>
+</body>
+</html>

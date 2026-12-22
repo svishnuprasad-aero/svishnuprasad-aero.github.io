@@ -53,6 +53,13 @@ Open the page on github.com (for example `index.html`), click the pencil icon, u
 - **GitHub link:** in `index.html`, find the Instagram link in the Contact section and add a line below it in the same style.
 - **A new project:** copy one of the files in `projects/`, rename it, edit the text, and copy one project card block in `index.html` (search for `<article class="card"`) to link to it.
 
+## CAD & mechanical design
+
+- `cad.html` is the CAD page: pump (`#pump`), motor mount (`#motor-mount`), drill jig (`#drill-jig`) and flight-controller case (`#fc-case`). The home page links to it from the "Built in CAD" section (`#cad`), four cards.
+- Each project's files are in `assets/cad/<project>/`: web images (`.webp`), the 3D model for the viewer (`model.glb`), drawing PDFs and a download zip of STEP files.
+- To add a project: copy one `<section class="cad-sec">` block in `cad.html`, put its files in a new `assets/cad/<name>/` folder, and add a card in the `#cad` section of `index.html`.
+- The 3D viewer is Google's model-viewer, loaded from jsDelivr. It reads `.glb` files.
+
 ## Sharing and search
 
 - `assets/og-image.png` is the preview card shown when the site is shared on LinkedIn, WhatsApp, Slack and similar. Every page points to it. To change it, replace the file with another 1200 × 630 image of the same name.
