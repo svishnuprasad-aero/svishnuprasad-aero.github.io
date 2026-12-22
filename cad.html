@@ -20,230 +20,313 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222-jetphone">
 <script>(function(){var r=document.documentElement;function s(){var z=Math.min(innerWidth/1440,innerHeight/800);r.style.setProperty("--z",Math.max(1,Math.min(2.6,z)).toFixed(3))}s();addEventListener("resize",s)})()</script>
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
-.cad-sec{max-width:1280px;margin:0 auto;padding:56px 40px;box-sizing:border-box}
-.cad-eye{margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;color:#C9A26B;text-transform:uppercase}
-.cad-h{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(44px,6vw,72px);line-height:.95;text-transform:uppercase;color:#F3F1EC}
-.cad-lead{margin:16px 0 0;font-size:19px;line-height:1.6;color:#C9C5BC;max-width:720px}
-.cad-figs{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border:1px solid #23262C;border-radius:4px;overflow:hidden}
-.cad-figs div{padding:16px 18px;border-right:1px solid #23262C;border-bottom:1px solid #23262C;margin:-1px -1px 0 0}
-.cad-figs dt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8A82;text-transform:uppercase}
-.cad-figs dd{margin:6px 0 0;font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:600;line-height:1.05;color:#F3F1EC}
-.cad-figs dd small{display:block;margin-top:4px;font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:#C9C5BC}
-.cad-media{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px}
-.cad-view{flex:3 1 520px;min-width:0;position:relative;border:1px solid #23262C;border-radius:4px;background:radial-gradient(120% 90% at 50% 20%,#1A1E24 0%,#0C0E12 70%)}
-.cad-view model-viewer{width:100%;height:440px;--poster-color:transparent;background:transparent}
-.cad-view p{position:absolute;left:14px;bottom:10px;margin:0;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8A82;pointer-events:none}
-.cad-gal{flex:2 1 320px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center}
-.cad-gal a{display:block;border:1px solid #23262C;border-radius:4px;overflow:hidden;background:#EEF0F2}
-.cad-gal a.wide{grid-column:1 / -1}
-.cad-gal img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover}
-.cad-gal a.wide img{aspect-ratio:auto;object-fit:contain}
-.cad-gal figcaption{padding:8px 10px;background:#0C0E12;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:#C9C5BC}
-.cad-body{margin-top:32px;display:flex;flex-wrap:wrap;gap:40px}
-.cad-body>div{flex:1 1 440px;min-width:0}
-.cad-body>div:only-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;align-items:start}
-.cad-body>div:only-child>*{grid-column:1}
-.cad-body>div:only-child>.cad-draw{grid-column:2;grid-row:1 / span 6;margin-top:0}
-@media(max-width:880px){.cad-body>div:only-child{display:block}.cad-body>div:only-child>.cad-draw{margin-top:16px}}
-.cad-sub{margin:0 0 14px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#C9A26B}
-.cad-list{margin:0;padding-left:20px;color:#C9C5BC;display:flex;flex-direction:column;gap:12px}
-.cad-list strong{color:#F3F1EC;font-weight:500}
-.cad-dl{display:flex;flex-direction:column;gap:10px}
-.cad-dl a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:12px 16px;border:1px solid #23262C;border-radius:4px;color:#F3F1EC;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;text-decoration:none}
-.cad-dl a:hover{border-color:#C9A26B;color:#C9A26B}
-.cad-dl a span{color:#8E8A82;font-size:12px;white-space:nowrap}
-.cad-draw{margin-top:16px;display:block;border:1px solid #23262C;border-radius:4px;overflow:hidden;background:#FFFFFF}
-.cad-draw img{display:block;width:100%;height:auto}
-.cad-note{margin-top:28px;padding:20px 24px;border:1px solid #23262C;border-left:2px solid #C9A26B;border-radius:4px;color:#C9C5BC;max-width:880px}
-.cad-jump{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
-.cad-jump a{padding:10px 14px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border:1px solid #23262C;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:#F3F1EC;text-decoration:none;text-transform:uppercase}
-.cad-jump a:hover{border-color:#C9A26B;color:#C9A26B}
-.cad-pair{border:1px solid #2E3238;border-radius:8px;margin-top:8px}
-.cad-pair-head{padding:28px 32px;border-bottom:1px solid #23262C;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline}
-.cad-flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#C9C5BC}
-.cad-flow b{font-weight:500;color:#F3F1EC;padding:6px 10px;border:1px solid #23262C;border-radius:4px}
-.cad-pair .cad-sec{padding:40px 32px}
-.cad-pair .cad-sec+.cad-sec{border-top:1px dashed #2E3238}
-.cad-rule{height:1px;background:#23262C;max-width:1200px;margin:0 auto}
-@media(max-width:700px){
-  .cad-sec{padding:40px 20px}
-  .cad-pair .cad-sec{padding:32px 16px}
-  .cad-pair-head{padding:24px 16px}
-  .cad-view model-viewer{height:320px}
-  .cad-lead{font-size:17px}
-  .cad-figs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cad-figs dd{font-size:22px}
+:root{color-scheme:dark;--ink:#050608;--raise:#0C0E12;--line:#23262C;--text:#F3F1EC;--body:#C9C5BC;--muted:#8E8A82;--brass:#C9A26B;--brass-rule:#6E5B40;--brass-hi:#E3C796;--mono:"JetBrains Mono",ui-monospace,monospace;--display:"Barlow Condensed",Impact,sans-serif;--gap:clamp(20px,4.2vw,96px);--head:clamp(63px,5vw,90px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;font:400 clamp(16px,1.15vw,21px)/1.6 Inter,system-ui,sans-serif;background:var(--ink);color:var(--text)}
+[hidden]{display:none!important}
+.wrap{width:min(100% - 2 * var(--gap),calc(1540px * var(--z,1)));margin-inline:auto}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{border:0;background:transparent;padding:0;font:inherit}
+a:hover,button:hover{color:var(--brass-hi)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.skip{position:absolute;left:0;top:-100px;padding:12px 16px}.skip:focus{top:0;background:var(--ink);z-index:10}
+header{background:var(--ink);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.row{height:var(--head);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.name,h2,h3{font-family:var(--display);font-weight:600;text-transform:uppercase;line-height:.93}
+.name{font-size:clamp(22px,1.7vw,32px);letter-spacing:.03em}
+nav{display:flex;gap:3vw}
+nav a,.label,.file,.home,#toggle,.hint,.views button,.plate span,dt,.bar,.open3d,.controls button,.getglb{font:400 clamp(12px,.85vw,16px)/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+nav a,.home,#toggle{padding:14px 0}
+nav a[aria-current]{color:var(--brass);text-decoration:underline;text-underline-offset:8px}
+#toggle{display:none}
+#toggle span{color:var(--brass);font-size:17px;margin-left:5px}
+.phoneHome{display:none}
+p,h1,h2,h3,dl,dd{margin:0}
+p{max-width:47ch;text-wrap:pretty;color:var(--body)}
+p+p{margin-top:1em}
+.label{letter-spacing:.18em;margin-bottom:clamp(16px,1.7vw,34px);color:var(--brass)}
+h2{font-size:clamp(46px,6.4vw,110px);letter-spacing:-.01em}
+.hero h2{font-size:min(7.4vw,calc(130px * var(--z,1)))}
+h3{font-size:clamp(31px,3vw,52px);line-height:1.02}
+h2+p,h3+p{margin-top:clamp(16px,1.7vw,30px)}
+.intro{padding:clamp(22px,2.4vw,40px) 0 0;color:var(--muted);font-size:clamp(14px,.9vw,17px);max-width:80ch}
+.intro::before{content:"";display:inline-block;width:22px;height:1px;background:var(--brass);vertical-align:middle;margin-right:12px}
+article{scroll-margin-top:var(--head);padding-top:clamp(72px,7vw,130px)}
+#pump{padding-top:0}
+.spread,.widehead{display:grid;gap:var(--gap);align-items:center;grid-template-columns:minmax(0,43fr) minmax(0,57fr)}
+.hero{min-height:min(830px,calc(89svh - var(--head)));padding:clamp(20px,2.2vw,44px) 0 clamp(40px,5vw,82px)}
+.widehead{grid-template-columns:1.2fr 1fr;align-items:end;margin-bottom:clamp(28px,3vw,50px)}
+.widehead>p{justify-self:end}
+.cut,.reverse{grid-template-columns:minmax(0,58fr) minmax(0,42fr)}
+.cut{gap:6vw;margin-top:clamp(40px,4vw,80px)}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:clamp(40px,4vw,80px)}
+.files{display:flex;align-items:center;flex-wrap:wrap;gap:8px 26px;margin-top:clamp(20px,2vw,40px)}
+.file{padding:12px 0 9px;border-bottom:1px solid var(--brass-rule);display:inline-block}
+.file span{color:var(--brass);margin-left:4px;font-family:Inter,sans-serif}
+.file:hover{border-color:currentColor}
+.viewer{min-width:0}
+.stage{position:relative;aspect-ratio:4 / 3;background:#EEF0F2;overflow:hidden}
+.hero .stage{max-height:calc(100svh - var(--head) - clamp(255px,16vw,340px));width:100%}
+.still{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:zoom-in}
+.still img{width:100%;height:100%;display:block;object-fit:contain}
+model-viewer{position:absolute;inset:0;width:100%;height:100%;--poster-color:transparent;background:radial-gradient(120% 90% at 50% 20%,#1A1E24 0%,#0C0E12 70%)}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:46px;margin-top:4px}
+.hint{color:var(--muted);font-size:clamp(11px,.8vw,14px)}
+.open3d,.getglb{color:var(--brass);padding:13px 0 13px 6px;flex:none}
+.controls{display:flex;align-items:center}
+.controls button{min-height:44px;min-width:44px}
+.controls button:not(:last-child){font:21px Inter,sans-serif}
+.controls button:is(:hover,:focus-visible){color:var(--brass)}
+.views{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(12px,2vw,36px);border-top:1px solid var(--line)}
+.views button{padding:14px 0;border-top:2px solid transparent;margin-top:-1px;color:var(--muted)}
+.views button[aria-pressed=true]{border-color:var(--brass);color:var(--brass)}
+.plate{display:block;width:100%;text-align:left;cursor:zoom-in}
+.plate img{display:block;width:100%;height:auto;background:#EEF0F2}
+.plate span{display:block;padding-top:12px;color:var(--muted);font-size:clamp(11px,.8vw,14px)}
+.sequence dl{display:grid;grid-template-columns:auto 1fr;gap:18px 22px;margin:28px 0 0}
+dt{padding:4px 0;color:var(--brass)}
+dd{color:var(--body)}
+footer{padding:clamp(80px,8vw,140px) 0 clamp(60px,6vw,100px);margin-top:clamp(60px,6vw,110px);border-top:1px solid var(--line)}
+footer p{max-width:68ch}
+footer h3+p{margin-top:clamp(16px,1.7vw,30px)}
+.credit{margin-top:clamp(40px,4vw,70px);padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font:400 12px/1.6 var(--mono);letter-spacing:.12em;text-transform:uppercase;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+dialog{width:98vw;max-width:1800px;max-height:96dvh;background:var(--ink);color:var(--text);border:none;padding:10px}
+dialog::backdrop{background:#000e}
+body:has(dialog[open]){overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}.bar>div{display:flex;gap:20px;flex:none}.bar button{min-height:46px}
+.large{overflow:auto;max-height:78dvh;background:#EEF0F2}
+.large img{display:block;width:100%;height:76dvh;object-fit:contain;cursor:zoom-in}
+.large.zoomed img{width:max(170%,1250px);height:auto;cursor:zoom-out}
+@media(max-width:1050px){nav{gap:2.3vw}.views{gap:1.6vw}.views button{letter-spacing:.03em;font-size:11px}}
+@media(max-width:850px){
+:root{--head:59px}
+.wrap{max-width:650px}
+.home{display:none}
+.name{font-size:22px}
+#toggle{display:block}
+nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;gap:0;background:var(--ink);padding:0 var(--gap) 14px;border-bottom:1px solid var(--line)}
+nav.open{display:flex}
+nav a{padding:16px 0}
+.phoneHome{display:block}
+.spread,.widehead{grid-template-columns:100%;gap:24px}
+.widehead{gap:16px}.widehead>p{justify-self:start}
+.hero{min-height:auto;padding:clamp(30px,5vh,60px) 0 28px;gap:0}
+h2,.hero h2{font-size:clamp(44px,13vw,86px)}
+.label{letter-spacing:.14em;font-size:11px;margin-bottom:15px}
+.copy{display:contents}
+.hero .viewer{grid-row:3;margin:20px 0 4px}
+.hero h2+p{margin-top:0}
+.hero .label{order:0}
+.files{margin-top:14px}
+.views{justify-content:space-between;gap:6px}
+.views button{font-size:clamp(11px,2.9vw,13px);letter-spacing:0;min-height:44px}
+.tools{margin-top:0}
+.comparison{gap:8px;margin-bottom:32px}
+.plate span{font-size:11px;letter-spacing:.01em;padding-top:8px}
+.cut{gap:22px}
+.right .viewer{order:-1}
+#fc-case .right .viewer{order:0}
+article{padding-top:64px}
+.bar{font-size:11px;letter-spacing:.01em}
 }
+@media(max-width:360px){:root{--gap:16px}.controls button{min-width:40px}.views{gap:4px}.views button{font-size:11px}.hint{font-size:11px;letter-spacing:.02em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="grid-bg" style="min-height:100vh;color:#F3F1EC;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;background-color:#050608">
-<header style="max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-bottom:1px solid #23262C">
-<a href="index.html#cad" style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#C9C5BC">← HOME</a>
-<a href="index.html" class="disp" style="font-size:24px;letter-spacing:.06em">S. Vishnu Prasad</a>
-</header>
-<main id="main">
-
-<section class="cad-sec" style="max-width:1280px;padding-top:64px">
-<p class="cad-eye">CAD &amp; mechanical design</p>
-<h1 class="cad-h" style="font-size:clamp(52px,8vw,104px)">Designed, checked,<br>ready to make.</h1>
-<p class="cad-lead">Four example parts and assemblies I designed and modelled, from the first sketch to drawings you could make them from. Every model on this page rotates in your browser, and the drawings and STEP files are free to download.</p>
-<div class="cad-note">These are example projects I built to show my CAD and design work. I've done similar projects professionally, but that work is under NDA, so I can't show it here. Depending on the job, I work in SolidWorks, FreeCAD, Rhino or other tools.</div>
-<nav class="cad-jump" aria-label="Projects on this page">
-<a href="#pump">01 Centrifugal pump</a><a href="#motor-mount">02 UAV motor mount</a><a href="#drill-jig">03 Drill jig</a><a href="#fc-case">04 Flight-controller case</a>
+<header>
+<div class="row wrap"><a class="name" href="index.html">S. Vishnu Prasad</a>
+<button aria-controls="index" aria-expanded="false" id="toggle">Projects <span aria-hidden="true">+</span></button>
+<nav id="index" aria-label="CAD projects">
+<a href="#pump">Pump</a><a href="#motor-mount">Motor mount</a><a href="#drill-jig">Drill jig</a><a href="#fc-case">Controller case</a>
+<a class="phoneHome" href="index.html">← Home</a>
 </nav>
-</section>
+<a class="home" href="index.html">← Home</a></div>
+</header>
 
-<div class="cad-rule"></div>
+<main id="main" class="wrap">
+<p class="intro">These are example projects I built to show my CAD and design work. I've done similar projects professionally, but that work is under NDA, so I can't show it here.</p>
 
-<!-- 01 PUMP -->
-<section id="pump" class="cad-sec" style="max-width:1280px">
-<p class="cad-eye">01 · Fluid machinery · assembly</p>
-<h2 class="cad-h">End-suction centrifugal pump</h2>
-<p class="cad-lead">A small water pump modelled as a full assembly: casing, impeller, shaft, bearings and seal, with a bill of materials for every part.</p>
-<div class="cad-media">
-<div class="cad-view">
-<model-viewer src="assets/cad/pump/model.glb" poster="assets/cad/pump/pump-assembly.webp" alt="3D model of the centrifugal pump assembly" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="35deg 70deg auto"></model-viewer>
-<p>DRAG TO ROTATE · SCROLL TO ZOOM</p>
+<article id="pump">
+<div class="spread hero">
+<div class="copy">
+<h1 class="label">CAD &amp; mechanical design · 01</h1>
+<h2>Centrifugal<br>pump</h2>
+<p>A small water pump modelled as a full assembly: casing, impeller, shaft, bearings and seal, with a bill of materials for every part.</p>
+<div class="files"><a class="file" href="assets/cad/pump/centrifugal-pump-cad.zip" download>STEP + bill of materials · ZIP<span aria-hidden="true"> ↓</span></a></div>
 </div>
-<div class="cad-gal">
-<a class="wide" href="assets/cad/pump/pump-exploded-view.webp"><figure style="margin:0"><img src="assets/cad/pump/pump-exploded-view.webp" alt="Exploded view of the pump with numbered parts" loading="lazy" width="1600" height="1000"><figcaption>Exploded view, 15 items</figcaption></figure></a>
-<a href="assets/cad/pump/pump-section-view.webp"><figure style="margin:0"><img src="assets/cad/pump/pump-section-view.webp" alt="Section through the pump showing impeller, shaft and bearings" loading="lazy" width="1600" height="1200"><figcaption>Section</figcaption></figure></a>
-<a href="assets/cad/pump/impeller.webp"><figure style="margin:0"><img src="assets/cad/pump/impeller.webp" alt="Closed impeller" loading="lazy" width="1600" height="1200"><figcaption>Impeller</figcaption></figure></a>
+<div class="viewer" data-glb="assets/cad/pump/model.glb" data-orbit="35deg 70deg auto" data-exposure="1.05" data-name="3D model of the centrifugal pump assembly">
+<div class="stage"><button class="still" aria-label="Enlarge: pump assembly"><img src="assets/cad/pump/pump-assembly.webp" alt="Pump assembly" width="1600" height="1200"></button></div>
+<div class="tools"><span class="hint" role="status">Select image to enlarge</span>
+<button class="open3d">View in 3D</button><div class="controls" hidden><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Reset</button></div>
+<a class="getglb" hidden href="assets/cad/pump/model.glb" download="pump.glb">Save GLB ↓</a></div>
+<div class="views" aria-label="Pump images">
+<button aria-pressed="true" data-src="assets/cad/pump/pump-assembly.webp" data-alt="Pump assembly">Assembly</button>
+<button aria-pressed="false" data-src="assets/cad/pump/pump-exploded-view.webp" data-alt="Exploded view of the pump with numbered parts">Exploded</button>
+<button aria-pressed="false" data-src="assets/cad/pump/pump-section-view.webp" data-alt="Section through the pump showing impeller, shaft and bearings">Section</button>
+<button aria-pressed="false" data-src="assets/cad/pump/impeller.webp" data-alt="Closed impeller">Impeller</button>
+<button aria-pressed="false" data-src="assets/cad/pump/volute-casing.webp" data-alt="Volute casing">Casing</button>
+</div></div>
 </div>
+<div class="spread cut">
+<button type="button" class="plate" data-src="assets/cad/pump/pump-exploded-view.webp" data-alt="Exploded view of the pump with numbered parts"><img src="assets/cad/pump/pump-exploded-view.webp" alt="Exploded view of the pump with numbered parts" width="1600" height="1200" loading="lazy"><span>Exploded view · 15 items</span></button>
+<div><h3>Every part modelled</h3>
+<p>The exploded view shows how the pump goes together, from the casing and impeller to the bought-in bearings, seal and fasteners.</p>
+<p>Each part is listed in the bill of materials that comes with the STEP files.</p></div>
 </div>
-<div class="cad-body">
-<div>
-<h3 class="cad-sub">FILES</h3>
-<div class="cad-dl">
-<a href="assets/cad/pump/centrifugal-pump-cad.zip" download>STEP files + bill of materials <span>ZIP · 1.2 MB</span></a>
-</div>
-<p style="margin:12px 0 0;font-size:14px;color:#8E8A82">Assembly, exploded and section models, the 5 made parts, 10 standard parts, and the BOM as a spreadsheet.</p>
-<a class="cad-draw" href="assets/cad/pump/volute-casing.webp" style="background:#EEF0F2"><img src="assets/cad/pump/volute-casing.webp" alt="Volute casing" loading="lazy" width="1600" height="1200"></a>
-</div>
-</div>
-</section>
+</article>
 
-<div class="cad-rule"></div>
+<article id="motor-mount">
+<div class="widehead"><div><p class="label">02 · Machined part</p><h2>UAV motor mount</h2></div>
+<p>A one-piece aluminium clamp that holds a drone motor on a square carbon-fibre arm. I modelled two versions: a solid block, and a pocketed one that is about 30&nbsp;% lighter.</p></div>
+<div class="comparison">
+<button type="button" class="plate" data-src="assets/cad/motor-mount/motor-mount-a.webp" data-alt="Version A, solid block"><img src="assets/cad/motor-mount/motor-mount-a.webp" alt="Version A, solid block" width="1600" height="1200" loading="lazy"><span>A · Solid / 149.6 g</span></button>
+<button type="button" class="plate" data-src="assets/cad/motor-mount/motor-mount-b.webp" data-alt="Version B, pocketed"><img src="assets/cad/motor-mount/motor-mount-b.webp" alt="Version B, pocketed" width="1600" height="1200" loading="lazy"><span>B · Pocketed / 104.8 g</span></button>
+</div>
+<div class="spread right">
+<div><h3>Same fit, less material</h3>
+<p>Both versions fit the same motor and arm. Version B takes material out where the part doesn't need it, and that's where the weight saving comes from.</p>
+<div class="files"><a class="file" href="assets/cad/motor-mount/drawing-b.pdf" target="_blank" rel="noopener">Drawing B · PDF<span aria-hidden="true"> ↗</span></a><a class="file" href="assets/cad/motor-mount/drawing-a.pdf" target="_blank" rel="noopener">Drawing A · PDF<span aria-hidden="true"> ↗</span></a><a class="file" href="assets/cad/motor-mount/uav-motor-mount-cad.zip" download>Both versions · STEP + drawings<span aria-hidden="true"> ↓</span></a></div></div>
+<div class="viewer" data-glb="assets/cad/motor-mount/model.glb" data-orbit="-30deg 60deg auto" data-exposure="1.1" data-name="3D model of the pocketed motor mount, version B">
+<div class="stage"><button class="still" aria-label="Enlarge: version B, pocketed"><img src="assets/cad/motor-mount/motor-mount-b.webp" alt="Version B, pocketed" width="1600" height="1200" loading="lazy"></button></div>
+<div class="tools"><span class="hint" role="status">Select image to enlarge</span>
+<button class="open3d">View in 3D</button><div class="controls" hidden><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Reset</button></div>
+<a class="getglb" hidden href="assets/cad/motor-mount/model.glb" download="motor-mount.glb">Save GLB ↓</a></div>
+<div class="views" aria-label="Motor mount images">
+<button aria-pressed="true" data-src="assets/cad/motor-mount/motor-mount-b.webp" data-alt="Version B, pocketed">Version B</button>
+<button aria-pressed="false" data-src="assets/cad/motor-mount/motor-mount-a.webp" data-alt="Version A, solid block">Version A</button>
+<button aria-pressed="false" data-src="assets/cad/motor-mount/drawing-b.webp" data-alt="Engineering drawing of the motor mount, version B">Drawing B</button>
+</div></div>
+</div>
+</article>
 
-<!-- 02 + 03 PAIR -->
-<section style="max-width:1280px;margin:0 auto;padding:56px 40px 0;box-sizing:border-box">
-<div class="cad-pair">
-<div class="cad-pair-head">
-<div style="flex:1 1 420px;min-width:0">
-<p class="cad-eye">02 + 03 · From part to production</p>
-<p style="margin:0;font-size:19px;line-height:1.6;color:#F3F1EC">I designed a UAV motor mount, then designed the jig that drills it in batches on a basic drill press.</p>
-</div>
-<div class="cad-flow" aria-label="Design chain"><b>Motor mount</b><span aria-hidden="true">→</span><b>Machined blank</b><span aria-hidden="true">→</span><b>Drill jig</b><span aria-hidden="true">→</span><b>Finished part</b></div>
-</div>
+<article id="drill-jig">
+<div class="widehead"><div><p class="label">03 · Fixture design</p><h2>Drill jig</h2></div>
+<p>A jig I designed to make the motor mount above in batches. It holds each blank so all its holes can be drilled on an ordinary drill press, without measuring and marking by hand.</p></div>
+<div class="spread reverse">
+<div class="viewer" data-glb="assets/cad/drill-jig/model.glb" data-orbit="30deg 70deg auto" data-exposure="1.1" data-name="3D model of the drill jig assembly">
+<div class="stage"><button class="still" aria-label="Enlarge: drill jig, closed"><img src="assets/cad/drill-jig/drill-jig-render-closed.webp" alt="Drill jig in the closed position" width="1600" height="1083" loading="lazy"></button></div>
+<div class="tools"><span class="hint" role="status">Select image to enlarge</span>
+<button class="open3d">View in 3D</button><div class="controls" hidden><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Reset</button></div>
+<a class="getglb" hidden href="assets/cad/drill-jig/model.glb" download="drill-jig.glb">Save GLB ↓</a></div>
+<div class="views" aria-label="Drill jig images">
+<button aria-pressed="true" data-src="assets/cad/drill-jig/drill-jig-render-closed.webp" data-alt="Drill jig in the closed position">Closed</button>
+<button aria-pressed="false" data-src="assets/cad/drill-jig/drill-jig-render-loading.webp" data-alt="Drill jig open, with a blank being loaded">Loading</button>
+<button aria-pressed="false" data-src="assets/cad/drill-jig/drill-jig-load-and-lock.webp" data-alt="Two steps: load the blank with the handle up, then lock with the handle down">Load &amp; lock</button>
+<button aria-pressed="false" data-src="assets/cad/drill-jig/drawing.webp" data-alt="Assembly drawing of the drill jig">Drawing</button>
+</div></div>
+<div class="sequence">
+<h3>How it's used</h3>
+<dl><dt>Load</dt><dd>Slide a machined blank into the jig with the handle up.</dd>
+<dt>Lock</dt><dd>Push the handle down to clamp the blank in place.</dd>
+<dt>Drill</dt><dd>Guide bushings line the drill up with every hole.</dd></dl>
+<div class="files"><a class="file" href="assets/cad/drill-jig/drawing.pdf" target="_blank" rel="noopener">Assembly drawing · PDF<span aria-hidden="true"> ↗</span></a><a class="file" href="assets/cad/drill-jig/drill-jig-cad.zip" download>STEP files · ZIP<span aria-hidden="true"> ↓</span></a></div>
+</div></div>
+</article>
 
-<!-- 02 MOTOR MOUNT -->
-<section id="motor-mount" class="cad-sec">
-<p class="cad-eye">02 · UAV · machined part</p>
-<h2 class="cad-h">UAV motor mount: solid vs pocketed</h2>
-<p class="cad-lead">A one-piece aluminium clamp that holds a drone motor on a square carbon-fibre arm. I modelled two versions: a solid block, and a pocketed one that is about 30 % lighter.</p>
-<div class="cad-media">
-<div class="cad-view">
-<model-viewer src="assets/cad/motor-mount/model.glb" poster="assets/cad/motor-mount/motor-mount-b.webp" alt="3D model of the pocketed motor mount, version B" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.1" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="-30deg 60deg auto"></model-viewer>
-<p>VERSION B · DRAG TO ROTATE</p>
+<article id="fc-case">
+<div class="spread right">
+<div><p class="label">04 · 3D printing</p><h2>Flight-controller<br>case</h2>
+<p>A two-part 3D-printed case for a drone flight controller. It clicks shut, opens with a screwdriver and prints with no supports.</p>
+<div class="files"><a class="file" href="assets/cad/fc-case/drawing.pdf" target="_blank" rel="noopener">Drawing · PDF<span aria-hidden="true"> ↗</span></a><a class="file" href="assets/cad/fc-case/fc-case-cad.zip" download>STEP + print plate · ZIP<span aria-hidden="true"> ↓</span></a></div></div>
+<div class="viewer" data-glb="assets/cad/fc-case/model.glb" data-orbit="30deg 60deg auto" data-exposure="1.05" data-name="3D model of the flight-controller case, base and lid">
+<div class="stage"><button class="still" aria-label="Enlarge: assembled case"><img src="assets/cad/fc-case/fc-case-assembly.webp" alt="Assembled case with vents and connector notches" width="1600" height="1200" loading="lazy"></button></div>
+<div class="tools"><span class="hint" role="status">Select image to enlarge</span>
+<button class="open3d">View in 3D</button><div class="controls" hidden><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Reset</button></div>
+<a class="getglb" hidden href="assets/cad/fc-case/model.glb" download="fc-case.glb">Save GLB ↓</a></div>
+<div class="views" aria-label="Flight-controller case images">
+<button aria-pressed="true" data-src="assets/cad/fc-case/fc-case-assembly.webp" data-alt="Assembled case with vents and connector notches">Assembled</button>
+<button aria-pressed="false" data-src="assets/cad/fc-case/print-plate.webp" data-alt="Base and lid laid out on the print plate">Print plate</button>
+<button aria-pressed="false" data-src="assets/cad/fc-case/drawing.webp" data-alt="Engineering drawing of the flight-controller case base">Drawing</button>
+</div></div>
 </div>
-<div class="cad-gal">
-<a href="assets/cad/motor-mount/motor-mount-a.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-a.webp" alt="Version A, solid block" loading="lazy" width="1600" height="1200"><figcaption>A · solid, 149.6 g</figcaption></figure></a>
-<a href="assets/cad/motor-mount/motor-mount-b.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-b.webp" alt="Version B, pocketed" loading="lazy" width="1600" height="1200"><figcaption>B · pocketed, 104.8 g</figcaption></figure></a>
+<div class="spread cut">
+<button type="button" class="plate" data-src="assets/cad/fc-case/print-plate.webp" data-alt="Base and lid laid out on the print plate"><img src="assets/cad/fc-case/print-plate.webp" alt="Base and lid laid out on the print plate" width="1600" height="1200" loading="lazy"><span>Base and lid · print orientation</span></button>
+<div><h3>Prints without supports</h3>
+<p>Both parts are shaped to print flat on the bed with no support material. After printing, the lid simply snaps onto the base.</p></div>
 </div>
-</div>
-<div class="cad-body">
-<div>
-<h3 class="cad-sub">FILES</h3>
-<div class="cad-dl">
-<a href="assets/cad/motor-mount/drawing-b.pdf">Drawing, version B <span>PDF · A3</span></a>
-<a href="assets/cad/motor-mount/drawing-a.pdf">Drawing, version A <span>PDF · A3</span></a>
-<a href="assets/cad/motor-mount/uav-motor-mount-cad.zip" download>STEP files A + B, both drawings <span>ZIP · 0.5 MB</span></a>
-</div>
-<a class="cad-draw" href="assets/cad/motor-mount/drawing-b.pdf"><img src="assets/cad/motor-mount/drawing-b.webp" alt="Engineering drawing MM-002-B, UAV motor mount version B" loading="lazy" width="1700" height="1203"></a>
-</div>
-</div>
-</section>
-
-<!-- 03 DRILL JIG -->
-<section id="drill-jig" class="cad-sec">
-<p class="cad-eye">03 · Manufacturing · fixture design</p>
-<h2 class="cad-h">Drill jig for the motor mount</h2>
-<p class="cad-lead">A jig that drills the holes in a batch of motor-mount blanks on an ordinary drill press, so no part has to be measured and marked by hand.</p>
-<div class="cad-media">
-<div class="cad-view">
-<model-viewer src="assets/cad/drill-jig/model.glb" poster="assets/cad/drill-jig/drill-jig-render-closed.webp" alt="3D model of the drill jig assembly" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.1" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="30deg 70deg auto"></model-viewer>
-<p>DRAG TO ROTATE · SCROLL TO ZOOM</p>
-</div>
-<div class="cad-gal">
-<a class="wide" href="assets/cad/drill-jig/drill-jig-load-and-lock.webp"><figure style="margin:0"><img src="assets/cad/drill-jig/drill-jig-load-and-lock.webp" alt="Two steps: load the blank with the handle up, then lock with the handle down" loading="lazy" width="1600" height="949"><figcaption>Load, then lock</figcaption></figure></a>
-</div>
-</div>
-<div class="cad-body">
-<div>
-<h3 class="cad-sub">FILES</h3>
-<div class="cad-dl">
-<a href="assets/cad/drill-jig/drawing.pdf">Assembly drawing, 2 sheets <span>PDF · A3</span></a>
-<a href="assets/cad/drill-jig/drill-jig-cad.zip" download>STEP files: assembly, parts, blank <span>ZIP · 1.6 MB</span></a>
-</div>
-<a class="cad-draw" href="assets/cad/drill-jig/drawing.pdf"><img src="assets/cad/drill-jig/drawing.webp" alt="Assembly drawing JIG-003, drill jig for MM-002-B" loading="lazy" width="1700" height="1203"></a>
-</div>
-</div>
-</section>
-</div>
-</section>
-
-<div class="cad-rule" style="margin-top:56px"></div>
-
-<!-- 04 FC CASE -->
-<section id="fc-case" class="cad-sec" style="max-width:1280px">
-<p class="cad-eye">04 · Electronics enclosure · 3D printing</p>
-<h2 class="cad-h">Snap-fit flight-controller case</h2>
-<p class="cad-lead">A two-part 3D-printed case for a drone flight controller. It clicks shut, opens with a screwdriver and prints with no supports.</p>
-<div class="cad-media">
-<div class="cad-view">
-<model-viewer src="assets/cad/fc-case/model.glb" poster="assets/cad/fc-case/fc-case-assembly.webp" alt="3D model of the flight-controller case, base and lid" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="30deg 60deg auto"></model-viewer>
-<p>DRAG TO ROTATE · SCROLL TO ZOOM</p>
-</div>
-<div class="cad-gal">
-<a class="wide" href="assets/cad/fc-case/print-plate.webp"><figure style="margin:0"><img src="assets/cad/fc-case/print-plate.webp" alt="Base and lid laid out on the print plate" loading="lazy" width="1600" height="1200" style="aspect-ratio:16 / 10;object-fit:cover"><figcaption>Print plate: both parts, no supports</figcaption></figure></a>
-<a class="wide" href="assets/cad/fc-case/fc-case-assembly.webp"><figure style="margin:0"><img src="assets/cad/fc-case/fc-case-assembly.webp" alt="Assembled case with vents and connector notches" loading="lazy" width="1600" height="1200" style="aspect-ratio:16 / 10;object-fit:cover"><figcaption>Assembled</figcaption></figure></a>
-</div>
-</div>
-<div class="cad-body">
-<div>
-<h3 class="cad-sub">FILES</h3>
-<div class="cad-dl">
-<a href="assets/cad/fc-case/drawing.pdf">Drawing, 2 sheets <span>PDF · A3</span></a>
-<a href="assets/cad/fc-case/fc-case-cad.zip" download>STEP files + print plate (3MF) <span>ZIP · 0.6 MB</span></a>
-</div>
-<a class="cad-draw" href="assets/cad/fc-case/drawing.pdf"><img src="assets/cad/fc-case/drawing.webp" alt="Engineering drawing FCC-004, flight-controller case base" loading="lazy" width="1700" height="1203"></a>
-</div>
-</div>
-</section>
-
-<div class="cad-rule"></div>
-
-<section class="cad-sec" style="max-width:1280px;padding-bottom:96px">
-<p class="cad-eye">Work with me</p>
-<p class="cad-h" style="font-size:clamp(40px,5vw,64px)">Need a part designed?</p>
-<p class="cad-lead">I can take a part from an idea through to a finished 3D model and drawings, ready for manufacturing, in SolidWorks, FreeCAD, Rhino or whatever tool your project uses.</p>
-<div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:24px 40px">
-<a href="index.html#contact" class="arrow">Contact me →</a>
-<a href="index.html#work" class="arrow">Case studies →</a>
-</div>
-</section>
-
+</article>
 </main>
-</div>
+
+<footer class="wrap"><h3>Need a part designed?</h3>
+<p>I can take a part from an idea through to a finished 3D model and drawings, ready for manufacturing, in SolidWorks, FreeCAD, Rhino or whatever tool your project uses.</p>
+<div class="files"><a class="file" href="index.html#contact">Contact me →</a><a class="file" href="index.html#work">Case studies →</a><a class="file" href="#pump">Back to top ↑</a></div>
+<p class="credit"><span>© 2026 S. Vishnu Prasad · Mumbai, India</span><span>B.E. Aerospace Engineering · BMS College of Engineering</span></p>
+</footer>
+
+<dialog aria-labelledby="legend"><div class="bar"><span id="legend"></span><div><button id="zoom">Zoom in</button><button id="close">Close</button></div></div><div class="large"><img alt=""></div></dialog>
+
 <script>
-// Respect "reduce motion": stop the models auto-rotating.
-(function(){var m=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');function set(){document.querySelectorAll('model-viewer').forEach(function(v){if(m&&m.matches){v.removeAttribute('auto-rotate')}else{v.setAttribute('auto-rotate','')}})}set();if(m&&m.addEventListener)m.addEventListener('change',set)})();
+(function(){
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const modal=$('dialog'),full=$('.large img'),zoom=$('#zoom'),menu=$('#toggle'),nav=$('#index');
+function setMenu(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.querySelector('span').textContent=open?'−':'+'}
+menu.onclick=e=>{e.stopPropagation();setMenu(!nav.classList.contains('open'))};
+document.addEventListener('click',e=>{if(!nav.contains(e.target))setMenu(false)});
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
+function magnified(b){full.parentElement.classList.toggle('zoomed',b);zoom.textContent=b?'Zoom out':'Zoom in'}
+function enlarge(src,alt){$('#legend').textContent=alt;full.src=src;full.alt=alt;magnified(false);modal.showModal();full.parentElement.scrollTo(0,0)}
+zoom.onclick=full.onclick=()=>magnified(!full.parentElement.classList.contains('zoomed'));
+$('#close').onclick=()=>modal.close();
+all('.plate').forEach(b=>b.onclick=()=>enlarge(b.dataset.src,b.dataset.alt));
+let ready3D;
+function loadViewer(){
+ if(!ready3D)ready3D=(async()=>{
+  const probe=document.createElement('canvas').getContext('webgl2')||document.createElement('canvas').getContext('webgl');
+  if(!probe)throw new Error('WebGL unavailable');
+  await import('https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js');
+  await customElements.whenDefined('model-viewer');
+ })();
+ return ready3D;
+}
+all('.viewer').forEach(el=>{
+ const stage=el.querySelector('.stage'),controls=el.querySelector('.controls'),still=el.querySelector('.still'),pic=still.querySelector('img'),buttons=[...el.querySelectorAll('.views button')],load=el.querySelector('.open3d'),download=el.querySelector('.getglb'),hint=el.querySelector('.hint');
+ let mv=null,failed=false,timeout=null,current=buttons[0];
+ still.onclick=()=>enlarge(current.dataset.src,current.dataset.alt);
+ function select(b){
+  clearTimeout(timeout);current=b;buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  if(mv)mv.hidden=true;
+  controls.hidden=true;still.hidden=false;load.hidden=failed;download.hidden=!failed;
+  pic.src=b.dataset.src;pic.alt=b.dataset.alt;still.setAttribute('aria-label','Enlarge: '+b.dataset.alt);
+  hint.textContent=failed?'3D viewer unavailable':'Select image to enlarge';
+ }
+ buttons.forEach(b=>b.onclick=()=>select(b));
+ function fallback(){failed=true;select(current)}
+ load.onclick=async()=>{
+  load.disabled=true;
+  try{
+   await loadViewer();
+   if(!mv){
+    mv=document.createElement('model-viewer');
+    const attrs={'camera-controls':'','interaction-prompt':'none','shadow-intensity':'0.8','exposure':el.dataset.exposure,'environment-image':'neutral','camera-orbit':el.dataset.orbit,'touch-action':'pan-y','alt':el.dataset.name};
+    for(const k in attrs)mv.setAttribute(k,attrs[k]);
+    mv.addEventListener('load',()=>{clearTimeout(timeout);if(!mv.hidden)hint.textContent='Drag to rotate'});
+    mv.addEventListener('error',fallback);
+    mv.src=el.dataset.glb;stage.append(mv);
+    const [minus,plus,reset]=controls.querySelectorAll('button');
+    minus.onclick=()=>mv.zoom(-2);plus.onclick=()=>mv.zoom(2);
+    reset.onclick=()=>{mv.cameraOrbit=el.dataset.orbit;mv.cameraTarget='auto auto auto';mv.fieldOfView='auto';mv.jumpCameraToGoal()};
+   }
+   if(failed)return;
+   buttons.forEach(x=>x.setAttribute('aria-pressed','false'));
+   still.hidden=true;controls.hidden=false;load.hidden=true;mv.hidden=false;
+   hint.textContent=mv.loaded?'Drag to rotate':'Loading 3D model…';
+   if(!mv.loaded)timeout=setTimeout(()=>{if(!mv.loaded&&!mv.hidden)fallback()},15000);
+  }catch(_){fallback()}finally{load.disabled=false}
+ };
+});
+const chapters=all('main article'),links=all('#index a[href^="#"]');
+function highlight(){
+ const active=chapters.filter(x=>x.getBoundingClientRect().top<innerHeight*.38).pop()||chapters[0];
+ links.forEach(a=>a.hash==='#'+active.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',highlight,{passive:true});highlight();
+})();
 </script>
 </body>
 </html>
