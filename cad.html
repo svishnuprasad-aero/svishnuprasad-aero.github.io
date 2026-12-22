@@ -20,7 +20,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222-palette-a">
+<link rel="stylesheet" href="assets/site.css?v=20261222-behind2">
 <script>(function(){var r=document.documentElement;function s(){var z=Math.min(innerWidth/1440,innerHeight/800);r.style.setProperty("--z",Math.max(1,Math.min(2.6,z)).toFixed(3))}s();addEventListener("resize",s)})()</script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
@@ -37,7 +37,7 @@
 .cad-view{flex:3 1 520px;min-width:0;position:relative;border:1px solid #23262C;border-radius:4px;background:radial-gradient(120% 90% at 50% 20%,#1A1E24 0%,#0C0E12 70%)}
 .cad-view model-viewer{width:100%;height:440px;--poster-color:transparent;background:transparent}
 .cad-view p{position:absolute;left:14px;bottom:10px;margin:0;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8A82;pointer-events:none}
-.cad-gal{flex:2 1 320px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.cad-gal{flex:2 1 320px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center}
 .cad-gal a{display:block;border:1px solid #23262C;border-radius:4px;overflow:hidden;background:#EEF0F2}
 .cad-gal a.wide{grid-column:1 / -1}
 .cad-gal img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover}
@@ -92,7 +92,7 @@
 <section class="cad-sec" style="max-width:1280px;padding-top:64px">
 <p class="cad-eye">CAD &amp; mechanical design</p>
 <h1 class="cad-h" style="font-size:clamp(52px,8vw,104px)">Designed, checked,<br>ready to make.</h1>
-<p class="cad-lead">Four projects I took from a requirement all the way to files you could make the parts from, with the calculations in between. Every model on this page rotates in your browser, and the drawings and STEP files are free to download.</p>
+<p class="cad-lead">Four example parts and assemblies I designed and modelled, from the first sketch to drawings you could make them from. Every model on this page rotates in your browser, and the drawings and STEP files are free to download.</p>
 <div class="cad-note">These are example projects I built to show my CAD and design work. I've done similar projects professionally, but that work is under NDA, so I can't show it here. Depending on the job, I work in SolidWorks, FreeCAD, Rhino or other tools.</div>
 <nav class="cad-jump" aria-label="Projects on this page">
 <a href="#pump">01 Centrifugal pump</a><a href="#motor-mount">02 UAV motor mount</a><a href="#drill-jig">03 Drill jig</a><a href="#fc-case">04 Flight-controller case</a>
@@ -105,15 +105,7 @@
 <section id="pump" class="cad-sec" style="max-width:1280px">
 <p class="cad-eye">01 · Fluid machinery · assembly</p>
 <h2 class="cad-h">End-suction centrifugal pump</h2>
-<p class="cad-lead">A small transfer pump for clean water, sized from its duty point of 20 m³/h at 20 m of head and 2900 rpm. I worked out the hydraulics first, then designed the parts, picked the standard components and wrote the bill of materials.</p>
-<dl class="cad-figs">
-<div><dt>Duty point</dt><dd>20 m³/h · 20 m<small>2900 rpm, 2-pole motor at 50 Hz</small></dd></div>
-<div><dt>Specific speed</dt><dd>n<sub>q</sub> 22.9<small>Radial impeller, 2D blades</small></dd></div>
-<div><dt>Impeller</dt><dd>D2 130 mm<small>6 backward-curved blades, b2 9 mm</small></dd></div>
-<div><dt>Drive</dt><dd>2.2 kW<small>From 1.67 kW shaft power</small></dd></div>
-<div><dt>Bearing life</dt><dd>≈ 30,000 h<small>6204-2RS under ≈ 460 N thrust</small></dd></div>
-<div><dt>Assembly</dt><dd>0 clashes<small>15-line BOM to ISO / DIN / EN</small></dd></div>
-</dl>
+<p class="cad-lead">A small water pump modelled as a full assembly: casing, impeller, shaft, bearings and seal, with a bill of materials for every part.</p>
 <div class="cad-media">
 <div class="cad-view">
 <model-viewer src="assets/cad/pump/model.glb" poster="assets/cad/pump/pump-assembly.webp" alt="3D model of the centrifugal pump assembly" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="35deg 70deg auto"></model-viewer>
@@ -154,22 +146,13 @@
 <section id="motor-mount" class="cad-sec">
 <p class="cad-eye">02 · UAV · machined part</p>
 <h2 class="cad-h">UAV motor mount: solid vs pocketed</h2>
-<p class="cad-lead">A one-piece 6061-T6 clamp that holds a Hobbywing X-Rotor M4006 motor on a 20 mm square carbon-fibre arm. Version B weighs 30 % less than version A and still keeps its safety margins.</p>
-<dl class="cad-figs">
-<div><dt>Mass</dt><dd>150 → 105 g<small>−30 %, version A to B</small></dd></div>
-<div><dt>Design thrust</dt><dd>45.7 N<small>2 × the 2.33 kg datasheet thrust</small></dd></div>
-<div><dt>Flight loads</dt><dd>SF 139<small>Peak 1.99 MPa in version B</small></dd></div>
-<div><dt>Sizing case</dt><dd>SF 2.4<small>Clamp-bolt preload, version B</small></dd></div>
-<div><dt>Channel</dt><dd>20.1 <span style="font-size:18px">+0.05/0</span><small>Set by the preload check</small></dd></div>
-<div><dt>Make</dt><dd>3-axis CNC<small>6061-T6, ISO 2768-m</small></dd></div>
-</dl>
+<p class="cad-lead">A one-piece aluminium clamp that holds a drone motor on a square carbon-fibre arm. I modelled two versions: a solid block, and a pocketed one that is about 30 % lighter.</p>
 <div class="cad-media">
 <div class="cad-view">
 <model-viewer src="assets/cad/motor-mount/model.glb" poster="assets/cad/motor-mount/motor-mount-b.webp" alt="3D model of the pocketed motor mount, version B" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.1" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="-30deg 60deg auto"></model-viewer>
 <p>VERSION B · DRAG TO ROTATE</p>
 </div>
 <div class="cad-gal">
-<a class="wide" href="assets/cad/motor-mount/motor-mount-stress-A-vs-B.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-stress-A-vs-B.webp" alt="Von Mises stress in version A and version B under design loads" loading="lazy" width="1600" height="695"><figcaption>FEA at design loads: A (left) vs B (right)</figcaption></figure></a>
 <a href="assets/cad/motor-mount/motor-mount-a.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-a.webp" alt="Version A, solid block" loading="lazy" width="1600" height="1200"><figcaption>A · solid, 149.6 g</figcaption></figure></a>
 <a href="assets/cad/motor-mount/motor-mount-b.webp"><figure style="margin:0"><img src="assets/cad/motor-mount/motor-mount-b.webp" alt="Version B, pocketed" loading="lazy" width="1600" height="1200"><figcaption>B · pocketed, 104.8 g</figcaption></figure></a>
 </div>
@@ -191,15 +174,7 @@
 <section id="drill-jig" class="cad-sec">
 <p class="cad-eye">03 · Manufacturing · fixture design</p>
 <h2 class="cad-h">Drill jig for the motor mount</h2>
-<p class="cad-lead">It drills the motor holes and clamp-bolt holes in a batch of machined mount blanks on an ordinary drill press, without measuring each part.</p>
-<dl class="cad-figs">
-<div><dt>Location</dt><dd>3-2-1<small>On the part's own datums A, C, B</small></dd></div>
-<div><dt>Holes per part</dt><dd>8<small>4 × Ø3.4 motor, 4 pinch holes</small></dd></div>
-<div><dt>Bushings</dt><dd>DIN 179<small>2 mm chip gap at every hole</small></dd></div>
-<div><dt>Clamp</dt><dd>Own design<small>Over-centre, locks 3° past dead centre</small></dd></div>
-<div><dt>Clamp stroke</dt><dd>4.72 mm<small>Part slides in freely when open</small></dd></div>
-<div><dt>Assembly</dt><dd>0 clashes<small>36 solids, full travel checked</small></dd></div>
-</dl>
+<p class="cad-lead">A jig that drills the holes in a batch of motor-mount blanks on an ordinary drill press, so no part has to be measured and marked by hand.</p>
 <div class="cad-media">
 <div class="cad-view">
 <model-viewer src="assets/cad/drill-jig/model.glb" poster="assets/cad/drill-jig/drill-jig-render-closed.webp" alt="3D model of the drill jig assembly" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.1" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="30deg 70deg auto"></model-viewer>
@@ -207,7 +182,6 @@
 </div>
 <div class="cad-gal">
 <a class="wide" href="assets/cad/drill-jig/drill-jig-load-and-lock.webp"><figure style="margin:0"><img src="assets/cad/drill-jig/drill-jig-load-and-lock.webp" alt="Two steps: load the blank with the handle up, then lock with the handle down" loading="lazy" width="1600" height="949"><figcaption>Load, then lock</figcaption></figure></a>
-<a class="wide" href="assets/cad/drill-jig/drill-jig-overcentre.webp"><figure style="margin:0"><img src="assets/cad/drill-jig/drill-jig-overcentre.webp" alt="Graphs of pad travel and closing moment against handle angle, showing the lock past dead centre" loading="lazy" width="1600" height="587"><figcaption>Over-centre check: the lock can't be back-driven</figcaption></figure></a>
 </div>
 </div>
 <div class="cad-body">
@@ -230,15 +204,7 @@
 <section id="fc-case" class="cad-sec" style="max-width:1280px">
 <p class="cad-eye">04 · Electronics enclosure · 3D printing</p>
 <h2 class="cad-h">Snap-fit flight-controller case</h2>
-<p class="cad-lead">A two-part PETG case for a Matek H743-SLIM flight controller. It clicks shut, opens with a screwdriver and prints with no supports.</p>
-<dl class="cad-figs">
-<div><dt>Snap fit</dt><dd>4 hooks<small>Cantilever beams in the base walls</small></dd></div>
-<div><dt>Hook strain</dt><dd>0.85 %<small>vs 1.1 % allowed across layers</small></dd></div>
-<div><dt>Forces</dt><dd>8 N / 13.8 N<small>To close / to open</small></dd></div>
-<div><dt>Print</dt><dd>54 min · 15.6 g<small>PETG, Prusa MK4</small></dd></div>
-<div><dt>Supports</dt><dd>None<small>Both parts, as oriented</small></dd></div>
-<div><dt>Board fit</dt><dd>30.5 mm<small>Mounting pattern, M3 stack</small></dd></div>
-</dl>
+<p class="cad-lead">A two-part 3D-printed case for a drone flight controller. It clicks shut, opens with a screwdriver and prints with no supports.</p>
 <div class="cad-media">
 <div class="cad-view">
 <model-viewer src="assets/cad/fc-case/model.glb" poster="assets/cad/fc-case/fc-case-assembly.webp" alt="3D model of the flight-controller case, base and lid" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="18deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" environment-image="neutral" loading="lazy" touch-action="pan-y" camera-orbit="30deg 60deg auto"></model-viewer>
@@ -266,7 +232,7 @@
 <section class="cad-sec" style="max-width:1280px;padding-bottom:96px">
 <p class="cad-eye">Work with me</p>
 <p class="cad-h" style="font-size:clamp(40px,5vw,64px)">Need a part designed?</p>
-<p class="cad-lead">I can take a part from the first calculations through to drawings and CNC or 3D-printing files, in SolidWorks, FreeCAD, Rhino or whatever tool your project uses.</p>
+<p class="cad-lead">I can take a part from an idea through to drawings and files for CNC machining or 3D printing, in SolidWorks, FreeCAD, Rhino or whatever tool your project uses.</p>
 <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:24px 40px">
 <a href="index.html#contact" class="arrow">Contact me →</a>
 <a href="index.html#work" class="arrow">Case studies →</a>
