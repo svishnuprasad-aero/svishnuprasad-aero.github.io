@@ -9,10 +9,11 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261222-cad3">
+<link rel="stylesheet" href="/assets/site.css?v=20261222-fixes">
 <script>(function(){var r=document.documentElement;function s(){var z=Math.min(innerWidth/1440,innerHeight/800);r.style.setProperty("--z",Math.max(1,Math.min(2.6,z)).toFixed(3))}s();addEventListener("resize",s)})()</script>
 <style>
 .nf-chute{animation:nf-sway 3.6s ease-in-out infinite alternate;transform-origin:50% 8%}
+@media(min-width:900px){.nf-br{display:none}main#main,body header{max-width:max(1280px,min(calc(88vw / var(--z,1)),1800px))!important}main#main>div:first-child{flex:1 1 640px!important}main#main>div:first-child>p{max-width:none!important}}
 @keyframes nf-sway{from{transform:rotate(-5deg) translateY(-4px)}to{transform:rotate(5deg) translateY(4px)}}
 @media(prefers-reduced-motion:reduce){.nf-chute{animation:none}}
 </style>
@@ -27,7 +28,7 @@
 <main id="main" style="flex:1;width:100%;max-width:1280px;margin:0 auto;padding:64px 40px 96px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
 <div style="flex:1 1 480px;min-width:0">
 <p class="eyebrow" style="margin:0 0 16px;color:#CFA06C">Error 404 · Page not found</p>
-<h1 class="disp" style="margin:0;font-size:clamp(56px,10vw,120px)">Off<br>trajectory.</h1>
+<h1 class="disp" style="margin:0;font-size:clamp(56px,10vw,120px)">Off<br class="nf-br"> trajectory.</h1>
 <p style="margin:24px 0 0;max-width:520px;font-size:18px;color:#CFCAC0">This page doesn't exist, or it has moved. The recovery system has deployed — here's a safe way back.</p>
 <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:24px 40px">
 <a href="/" class="arrow">Back to home →</a>

@@ -17,7 +17,7 @@ Every dashed box on the site is waiting for a file with a fixed name. Upload a f
 
 | File name | Where it shows |
 | --- | --- |
-| `assets/video/hero.mp4` | Behind the hero headline (keep it short, muted-friendly, under ~8 MB) |
+| `assets/video/hero.mp4` | Behind the hero headline (keep it short, muted-friendly, under ~8 MB). After uploading, open `index.html`, find the "Hero video slot" comment and change `data-src` to `src` on the line below it. |
 | `assets/img/recovery-canopy.jpg` | Recovery card on the home page + recovery case study |
 | `assets/img/recovery-prototype.jpg` | Recovery case study |
 | `assets/img/gyro-rig.jpg` | Gyroscope card + case study |

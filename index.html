@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261222-cad3">
+<link rel="stylesheet" href="assets/site.css?v=20261222-fixes">
 <script>(function(){var r=document.documentElement;function s(){var z=Math.min(innerWidth/1440,innerHeight/800);r.style.setProperty("--z",Math.max(1,Math.min(2.6,z)).toFixed(3))}s();addEventListener("resize",s)})()</script>
 </head>
 <body>
@@ -67,7 +67,8 @@
 <g stroke="#D9D6CF" stroke-width="1" opacity=".55"><path d="M122 470 Q200 488 278 470"/><path d="M92 560 Q200 584 308 560"/></g>
 <ellipse cx="200" cy="660" rx="150" ry="10" fill="#050608" stroke="#D9D6CF"/>
 </svg></div>
-<video class="hero-video" autoplay muted loop playsinline preload="none" aria-hidden="true" poster="" onerror="this.remove()"><source src="assets/video/hero.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
+<!-- Hero video slot: upload assets/video/hero.mp4, then change data-src to src on the next line. -->
+<video class="hero-video" autoplay muted loop playsinline preload="none" aria-hidden="true" poster="" onerror="this.remove()"><source data-src="assets/video/hero.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
 <div class="l-jet" aria-hidden="true"><svg viewBox="0 0 780 520" width="780" height="520" focusable="false">
 <defs><mask id="sr71-line-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="780" height="520" style="mask-type:luminance"><image href="assets/sr71-line.webp" x="0" y="0" width="780" height="520"/></mask></defs>
 <rect width="780" height="520" fill="#FFFFFF" mask="url(#sr71-line-mask)"/>
@@ -545,7 +546,7 @@
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px">
 
 <article class="glass reveal" style="border-radius:20px;overflow:hidden">
-<div class="slot" style="height:180px;margin:16px"><p class="eyebrow">Image slot · degree certificate</p><img src="assets/img/cert-degree.jpg" alt="B.E. Aerospace Engineering certificate" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="height:180px;margin:16px"><p class="eyebrow" aria-hidden="true">Image slot · degree certificate</p><img src="assets/img/cert-degree.jpg" alt="B.E. Aerospace Engineering certificate" loading="lazy" onerror="this.remove()"></div>
 <div style="padding:4px 24px 24px">
 <h3 class="disp" style="margin:0;font-size:30px;line-height:1.05">B.E. Aerospace Engineering</h3>
 <p style="margin:8px 0 0;color:#FFFFFF;font-size:15px">BMS College of Engineering, Bengaluru</p>
@@ -554,7 +555,7 @@
 </article>
 
 <article class="glass reveal" style="border-radius:20px;overflow:hidden">
-<div class="slot" style="height:180px;margin:16px"><p class="eyebrow">Image slot · certificate (in Drive)</p><img src="assets/img/cert-inspace.jpg" alt="IN-SPACe Model Rocketry — Grand Finale certificate" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="height:180px;margin:16px"><p class="eyebrow" aria-hidden="true">Image slot · certificate (in Drive)</p><img src="assets/img/cert-inspace.jpg" alt="IN-SPACe Model Rocketry — Grand Finale certificate" loading="lazy" onerror="this.remove()"></div>
 <div style="padding:4px 24px 24px">
 <h3 class="disp" style="margin:0;font-size:30px;line-height:1.05">IN-SPACe Model Rocketry — Grand Finale</h3>
 <p style="margin:8px 0 0;color:#FFFFFF;font-size:15px">IN-SPACe · ISRO · ASI · Kushinagar</p>
@@ -563,7 +564,7 @@
 </article>
 
 <article class="glass reveal" style="border-radius:20px;overflow:hidden">
-<div class="slot" style="height:180px;margin:16px"><p class="eyebrow">Image slot · certificate (in Drive)</p><img src="assets/img/cert-connectnext.jpg" alt="Virtual Twin Enabled Model Rocketry &amp; CanSat certificate" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="height:180px;margin:16px"><p class="eyebrow" aria-hidden="true">Image slot · certificate (in Drive)</p><img src="assets/img/cert-connectnext.jpg" alt="Virtual Twin Enabled Model Rocketry &amp; CanSat certificate" loading="lazy" onerror="this.remove()"></div>
 <div style="padding:4px 24px 24px">
 <h3 class="disp" style="margin:0;font-size:30px;line-height:1.05">Virtual Twin Enabled Model Rocketry &amp; CanSat</h3>
 <p style="margin:8px 0 0;color:#FFFFFF;font-size:15px">La Fondation Dassault Systèmes · ConnectNext</p>
@@ -572,7 +573,7 @@
 </article>
 
 <article class="glass reveal" style="border-radius:20px;overflow:hidden">
-<div class="slot" style="height:180px;margin:16px"><p class="eyebrow">Image slot · certificate (in Drive)</p><img src="assets/img/cert-gdt.jpg" alt="GD&amp;T Basics certificate" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="height:180px;margin:16px"><p class="eyebrow" aria-hidden="true">Image slot · certificate (in Drive)</p><img src="assets/img/cert-gdt.jpg" alt="GD&amp;T Basics certificate" loading="lazy" onerror="this.remove()"></div>
 <div style="padding:4px 24px 24px">
 <h3 class="disp" style="margin:0;font-size:30px;line-height:1.05">GD&amp;T Basics</h3>
 <p style="margin:8px 0 0;color:#FFFFFF;font-size:15px">Udemy · 10.5 hours</p>
@@ -581,7 +582,7 @@
 </article>
 
 <article class="glass reveal" style="border-radius:20px;overflow:hidden">
-<div class="slot" style="height:180px;margin:16px"><p class="eyebrow">Image slot · certificate</p><img src="assets/img/cert-drdo.jpg" alt="DRDO certificate certificate" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="height:180px;margin:16px"><p class="eyebrow" aria-hidden="true">Image slot · certificate</p><img src="assets/img/cert-drdo.jpg" alt="DRDO certificate certificate" loading="lazy" onerror="this.remove()"></div>
 <div style="padding:4px 24px 24px">
 <p class="eyebrow" style="margin:0 0 8px;color:#FFFFFF">File needed</p>
 <h3 class="disp" style="margin:0;font-size:30px;line-height:1.05">DRDO certificate</h3>
@@ -591,7 +592,7 @@
 </article>
 
 <article class="glass reveal" style="border-radius:20px;overflow:hidden">
-<div class="slot" style="height:180px;margin:16px"><p class="eyebrow">Image slot · certificates</p><img src="assets/img/cert-internships.jpg" alt="Internship certificates certificate" loading="lazy" onerror="this.remove()"></div>
+<div class="slot" style="height:180px;margin:16px"><p class="eyebrow" aria-hidden="true">Image slot · certificates</p><img src="assets/img/cert-internships.jpg" alt="Internship certificates certificate" loading="lazy" onerror="this.remove()"></div>
 <div style="padding:4px 24px 24px">
 <p class="eyebrow" style="margin:0 0 8px;color:#FFFFFF">Files needed</p>
 <h3 class="disp" style="margin:0;font-size:30px;line-height:1.05">Internship certificates</h3>
