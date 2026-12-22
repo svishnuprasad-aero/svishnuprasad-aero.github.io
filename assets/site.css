@@ -191,11 +191,6 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:calc(clamp(1
    backgrounds, because zoom would also scale their 100vh heights. */
 [style*="max-width:1360px"],[style*="max-width:1280px"]{zoom:var(--z,1)}
 
-/* Hero text sits above the planet horizon on every aspect ratio
-   (the horizon lands at roughly 75% of the screen height). */
-@media (min-width:901px){
-  .hero .l-copy{bottom:max(96px,calc(25vh + 40px))!important}
-}
 
 /* SR-71 flyby: the path follows the drawing's own 27° nose angle on every
    screen shape, so the jet never looks like it is sliding sideways,
@@ -248,12 +243,6 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:calc(clamp(1
 /* Phones: shorter empty scroll before the stats cards slide over the hero */
 @media(max-width:900px){.hero{height:calc(100vh + 380px)!important}}
 
-/* Tall screens (phones, portrait tablets, portrait monitors): the planet
-   horizon sits at ~77% of the screen height, so the hero text is anchored
-   just above it instead of running into it. */
-@media (orientation:portrait){
-  .hero .l-copy{bottom:calc(25vh + 36px)!important}
-}
 /* Phones and small tablets: tighter hero block, buttons side by side */
 @media (max-width:900px){
   .l-copy .eyebrow{margin-bottom:14px!important}
@@ -270,3 +259,10 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:calc(clamp(1
 }
 /* DFM & RFQ page uses its own content wrappers; scale them with the rest */
 .rfq-wrap{zoom:var(--z,1)}
+
+/* Hero layout: the planet is a background. The text block is centred
+   vertically in the screen below the menu on every device, and is free to
+   sit over the planet (sits slightly above true centre, which reads as
+   centred to the eye). */
+.hero .l-copy{top:0!important;bottom:0!important;display:flex;flex-direction:column;justify-content:center;
+  padding-top:calc(89px + 2vh);padding-bottom:6vh;box-sizing:border-box}
