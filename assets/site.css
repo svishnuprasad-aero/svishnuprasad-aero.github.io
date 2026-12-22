@@ -215,3 +215,21 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:calc(clamp(1
 @media(max-width:900px){
   .l-jet{--jw:clamp(270px,82vw,500px);--jet-start-y:min(68vh,calc(var(--jet-dx) * .516 - var(--jw) * .667 - 24px))}
 }
+
+/* ── Space management (home page) ─────────────────────────────────────
+   Values inside the zoomed wrappers are divided by --z so they render at
+   the size written here, whatever the screen.
+   Width: content uses ~94% of the screen (never narrower than before),
+   capped at 1.4x the scaled design width so lines stay readable on
+   ultrawide monitors.
+   Height: vertical gaps are fixed on screen instead of growing with
+   --z, and the largest gaps between sections are trimmed. */
+[style*="max-width:1360px"]{max-width:max(1360px,min(calc(94vw / var(--z,1)),1904px))!important}
+.hero{height:calc(100vh + 560px)!important}
+[style*="padding:0 40px 140px"]{padding-bottom:calc(72px / var(--z,1))!important}
+#experience.exp{margin-top:40px!important}
+#experience [style*="padding:140px 40px;display:flex"]{padding-top:calc(96px / var(--z,1))!important;padding-bottom:calc(64px / var(--z,1))!important}
+#work [style*="padding:120px 40px 40px"]{padding-top:calc(80px / var(--z,1))!important}
+#skills{padding-top:calc(64px / var(--z,1))!important}
+#research [style*="padding:160px 40px"]{padding-top:calc(96px / var(--z,1))!important;padding-bottom:calc(96px / var(--z,1))!important}
+#contact [style*="padding:220px 40px 120px"]{padding-top:calc(150px / var(--z,1))!important;padding-bottom:calc(96px / var(--z,1))!important}
