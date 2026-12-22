@@ -233,3 +233,17 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:calc(clamp(1
 #skills{padding-top:calc(64px / var(--z,1))!important}
 #research [style*="padding:160px 40px"]{padding-top:calc(96px / var(--z,1))!important;padding-bottom:calc(96px / var(--z,1))!important}
 #contact [style*="padding:220px 40px 120px"]{padding-top:calc(150px / var(--z,1))!important;padding-bottom:calc(96px / var(--z,1))!important}
+
+/* Hero planet: `.hero>div{height:100vh}` also caps the planet layer at one
+   screen, so when you scroll its bottom edge showed as a hard black band.
+   Let the planet drawing continue below that box, and clip the hero so the
+   extra drawing never adds page length. */
+.hero{overflow:clip}
+.hero>.mood-scene,.hero>.mood-scene>svg{overflow:visible!important}
+
+/* Hero headline: always "ENGINEERING / BEYOND BOUNDARIES." — the old fixed
+   860px limit forced a third line once the type reached full size. */
+.hero h1{max-width:none!important}
+.hero h1 .hero-line:first-child{display:block}
+/* Phones: shorter empty scroll before the stats cards slide over the hero */
+@media(max-width:900px){.hero{height:calc(100vh + 380px)!important}}
