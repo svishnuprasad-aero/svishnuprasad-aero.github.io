@@ -183,9 +183,9 @@ body::after{content:"";position:fixed;z-index:40;left:0;top:0;width:calc(clamp(1
 
 /* ── Large-screen scaling ─────────────────────────────────────────────
    --z is set by a tiny script in each page's <head>:
-   z = min(viewport width / 1600, viewport height / 1000), kept between 1 and 2.4.
-   Laptops and 1440p-or-smaller-height screens stay at 1 (unchanged);
-   1440p, ultrawide and 4K screens scale the content blocks up evenly,
+   z = min(viewport width / 1440, viewport height / 800), kept between 1 and 2.6.
+   Laptops stay at 1 (unchanged); 1080p monitors scale up about 1.2x,
+   1440p about 1.6x and 4K about 2.5x, evenly,
    so the layout keeps its proportions on any screen shape.
    Only the centred content wrappers are zoomed, never the full-screen
    backgrounds, because zoom would also scale their 100vh heights. */
