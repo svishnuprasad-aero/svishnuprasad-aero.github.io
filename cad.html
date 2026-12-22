@@ -88,8 +88,8 @@
 <section class="cad-sec" style="max-width:1280px;padding-top:64px">
 <p class="cad-eye">CAD &amp; mechanical design</p>
 <h1 class="cad-h" style="font-size:clamp(52px,8vw,104px)">Designed, checked,<br>ready to make.</h1>
-<p class="cad-lead">Four complete pieces, each taken from a real requirement to a model, the calculations behind it and the drawings or files needed to make it. Spin the 3D models, look through the drawings, or download the STEP files and open them in your own CAD tool.</p>
-<div class="cad-note">These are example projects I built to show what I can do in CAD and design engineering. My professional work includes similar projects that I can't share because of NDAs. I work in SolidWorks, FreeCAD, Rhino and other tools, whichever the project needs.</div>
+<p class="cad-lead">Four projects I took from a requirement all the way to files you could make the parts from, with the calculations in between. Every model on this page rotates in your browser, and the drawings and STEP files are free to download.</p>
+<div class="cad-note">These are example projects I built to show my CAD and design work. I've done similar projects professionally, but that work is under NDA, so I can't show it here. Depending on the job, I work in SolidWorks, FreeCAD, Rhino or other tools.</div>
 <nav class="cad-jump" aria-label="Projects on this page">
 <a href="#pump">01 Centrifugal pump</a><a href="#motor-mount">02 UAV motor mount</a><a href="#drill-jig">03 Drill jig</a><a href="#fc-case">04 Flight-controller case</a>
 </nav>
@@ -101,7 +101,7 @@
 <section id="pump" class="cad-sec" style="max-width:1280px">
 <p class="cad-eye">01 · Fluid machinery · assembly</p>
 <h2 class="cad-h">End-suction centrifugal pump</h2>
-<p class="cad-lead">A complete small transfer pump, sized from its duty point: 20 m³/h at 20 m of head and 2900 rpm, pumping clean water. Hydraulics first, then the parts, the standard components and a full bill of materials.</p>
+<p class="cad-lead">A small transfer pump for clean water, sized from its duty point of 20 m³/h at 20 m of head and 2900 rpm. I worked out the hydraulics first, then designed the parts, picked the standard components and wrote the bill of materials.</p>
 <dl class="cad-figs">
 <div><dt>Duty point</dt><dd>20 m³/h · 20 m<small>2900 rpm, 2-pole motor at 50 Hz</small></dd></div>
 <div><dt>Specific speed</dt><dd>n<sub>q</sub> 22.9<small>Radial impeller, 2D blades</small></dd></div>
@@ -125,11 +125,11 @@
 <div>
 <h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
 <ul class="cad-list">
-<li><strong>Hydraulics first.</strong> Tip speed, Wiesner slip and an assumed hydraulic efficiency of 0.82 set the impeller at D2 130 mm with a 9 mm outlet, giving the 20 m duty head.</li>
-<li><strong>Geometry you can build and check.</strong> Single-arc blades (β1 23.4° to β2 25°) and a 4-centre spiral volute ending in a 620 mm² throat and a conical diffuser.</li>
-<li><strong>Real materials and standard parts.</strong> Cast-iron casing and bracket, bronze impeller, stainless shaft. Bearings, mechanical seal, keys, circlip and fasteners are bought parts, each listed in the BOM with its standard.</li>
-<li><strong>Shaft and bearings checked.</strong> 7.24 N·m at 2.2 kW gives about 18 MPa of shear with the keyway. The front 6204 bearing reaches an L10 life of about 30,000 h.</li>
-<li><strong>Honest limits.</strong> This is first-pass textbook sizing with assumed efficiencies. The real pump curve would need a test or CFD.</li>
+<li>I started with the hydraulics. Tip speed, Wiesner slip and an assumed hydraulic efficiency of 0.82 put the impeller at D2 130 mm with a 9 mm outlet, which gives the 20 m duty head.</li>
+<li>The blades are single arcs (β1 23.4° to β2 25°) and the volute is a 4-centre spiral ending in a 620 mm² throat and a conical diffuser, so all of the geometry can be drawn and checked by hand.</li>
+<li>The casing and bracket are cast iron, the impeller is bronze and the shaft is stainless. Bearings, the mechanical seal, keys, circlip and fasteners are bought parts, and each one is in the BOM with its standard.</li>
+<li>At 2.2 kW the shaft carries 7.24 N·m, about 18 MPa of shear once you allow for the keyway. The front 6204 bearing has an L10 life of about 30,000 h.</li>
+<li>It's first-pass textbook sizing with assumed efficiencies, so the real pump curve would still need a test or CFD.</li>
 </ul>
 </div>
 <div>
@@ -160,7 +160,7 @@
 <section id="motor-mount" class="cad-sec">
 <p class="cad-eye">02 · UAV · machined part</p>
 <h2 class="cad-h">UAV motor mount: solid vs pocketed</h2>
-<p class="cad-lead">A one-piece 6061-T6 clamp that fixes a Hobbywing X-Rotor M4006 motor to a 20 mm square carbon-fibre arm. Version B takes out 30 % of the mass and keeps its safety margins.</p>
+<p class="cad-lead">A one-piece 6061-T6 clamp that holds a Hobbywing X-Rotor M4006 motor on a 20 mm square carbon-fibre arm. Version B weighs 30 % less than version A and still keeps its safety margins.</p>
 <dl class="cad-figs">
 <div><dt>Mass</dt><dd>150 → 105 g<small>−30 %, version A to B</small></dd></div>
 <div><dt>Design thrust</dt><dd>45.7 N<small>2 × the 2.33 kg datasheet thrust</small></dd></div>
@@ -184,10 +184,10 @@
 <div>
 <h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
 <ul class="cad-list">
-<li><strong>Loads from the datasheet.</strong> 2331 g of thrust and 0.47 N·m of torque at full throttle on a 17-inch prop, doubled to cover hard landings.</li>
-<li><strong>FEA on both versions.</strong> Linear static, quadratic tetrahedra refined at the screw seats. Flight loads leave a safety factor above 100, so they don't size this part, and a hand check confirms the order of magnitude.</li>
-<li><strong>What does size it: clamp-bolt preload.</strong> Tightening the pinch bolts bends the walls inward until they grip the tube. A first draft with a 20.2 +0.1 channel reached SF 1.1. Tightening it to 20.1 +0.05 brings it to SF 2.0–2.4.</li>
-<li><strong>Drawn for the machine shop.</strong> Datums A, B and C, ISO 2768-m, and an operation-by-operation plan for a 3-axis mill, including tool reach and chatter limits.</li>
+<li>The loads come from the motor's datasheet: 2331 g of thrust and 0.47 N·m of torque at full throttle on a 17-inch prop. I doubled them to cover hard landings.</li>
+<li>I ran linear static FEA on both versions, with quadratic tetrahedra refined at the screw seats. Flight loads leave a safety factor above 100, and a hand check gives the same order of magnitude, so flight loads aren't what sizes this part.</li>
+<li>Clamp-bolt preload is. Tightening the pinch bolts bends the walls inward until they grip the tube. My first draft, with a 20.2 +0.1 channel, only reached SF 1.1. Tightening the channel to 20.1 +0.05 brings it to SF 2.0–2.4.</li>
+<li>The drawings are made for the machine shop: datums A, B and C, ISO 2768-m, and an operation-by-operation plan for a 3-axis mill that covers tool reach and chatter limits.</li>
 </ul>
 </div>
 <div>
@@ -206,7 +206,7 @@
 <section id="drill-jig" class="cad-sec">
 <p class="cad-eye">03 · Manufacturing · fixture design</p>
 <h2 class="cad-h">Drill jig for the motor mount</h2>
-<p class="cad-lead">Drills the motor holes and clamp-bolt holes in a batch of machined mount blanks on an ordinary drill press, with no measuring per part. Load, lock, drill, done.</p>
+<p class="cad-lead">It drills the motor holes and clamp-bolt holes in a batch of machined mount blanks on an ordinary drill press, without measuring each part.</p>
 <dl class="cad-figs">
 <div><dt>Location</dt><dd>3-2-1<small>On the part's own datums A, C, B</small></dd></div>
 <div><dt>Holes per part</dt><dd>8<small>4 × Ø3.4 motor, 4 pinch holes</small></dd></div>
@@ -229,11 +229,11 @@
 <div>
 <h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
 <ul class="cad-list">
-<li><strong>No stack-up.</strong> The jig is built in the part's own drawing frame, so every jig dimension is a drawing dimension.</li>
-<li><strong>Datums chosen on purpose.</strong> The motor seat is primary (3 ground pads), the long side face secondary (2 pins, 63 mm apart, to control rotation), and the end face tertiary (1 pin).</li>
-<li><strong>Thrust goes somewhere solid.</strong> Each hole is drilled so the drill pushes away from the locator it must be square to, and a rigid backstop takes the load in every case.</li>
-<li><strong>A clamp designed from scratch.</strong> A straight-line slider-crank toggle with a 12 mm crank and 30 mm link. Locked 3° past dead centre, load on the pad only presses the handle harder onto its stop, so drilling can't open it.</li>
-<li><strong>Checked through its whole motion.</strong> No clashes at any handle angle, while sliding the part in, or while lifting it onto the pads.</li>
+<li>I built the jig in the part's own drawing frame, so every jig dimension is also a drawing dimension and nothing stacks up between the two.</li>
+<li>The motor seat is the primary datum (3 ground pads). The long side face is secondary, with 2 pins 63 mm apart to stop the part rotating, and the end face is tertiary (1 pin).</li>
+<li>Every hole is drilled so the drill pushes away from the locator it has to be square to, and a rigid backstop takes the thrust.</li>
+<li>The clamp is my own design: a straight-line slider-crank toggle with a 12 mm crank and a 30 mm link. It locks 3° past dead centre, where load on the pad only presses the handle harder onto its stop, so drilling can't open it.</li>
+<li>I checked the whole motion for clashes, at every handle angle, while sliding the part in and while lifting it onto the pads, and found none.</li>
 </ul>
 </div>
 <div>
@@ -278,11 +278,11 @@
 <div>
 <h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
 <ul class="cad-list">
-<li><strong>Sized for the weak direction.</strong> The hooks stand along the print's Z axis, so they bend across the layer lines. The allowable strain is a third of PETG's cross-layer break strain, which leaves room for repeated opening.</li>
-<li><strong>Releasable by design.</strong> The 45° retention face is the steepest that prints without support, so the lid comes off with a screwdriver through the windows.</li>
-<li><strong>Design for FDM.</strong> Overhangs of 45° or less, bridges of 5 mm or less, a 1.2 mm minimum wall, and both parts checked in their print orientation.</li>
-<li><strong>Insertion simulated.</strong> The lid steps down in 0.25 mm increments: each lip deflects to 0.6 mm and seats again, with no clash at any step.</li>
-<li><strong>Sliced for real.</strong> PrusaSlicer with Prusa's stock MK4 profile gives 54 minutes and 15.6 g, which matches a hand check of the solid volume.</li>
+<li>The hooks stand along the print's Z axis, so they bend across the layer lines, which is PETG's weak direction. I set the allowable strain at a third of the cross-layer break strain to leave room for opening the case again and again.</li>
+<li>The retention face is at 45°, the steepest angle that prints without support. That angle is also what lets the lid come off with a screwdriver through the windows.</li>
+<li>Both parts were checked in their print orientation: overhangs of 45° or less, bridges of 5 mm or less, and no wall thinner than 1.2 mm.</li>
+<li>I simulated the lid going on in 0.25 mm steps. Each lip deflects to 0.6 mm and seats again, with no clash at any step.</li>
+<li>PrusaSlicer with Prusa's stock MK4 profile gives 54 minutes and 15.6 g, which matches a hand check of the solid volume.</li>
 </ul>
 </div>
 <div>
@@ -301,7 +301,7 @@
 <section class="cad-sec" style="max-width:1280px;padding-bottom:96px">
 <p class="cad-eye">Work with me</p>
 <p class="cad-h" style="font-size:clamp(40px,5vw,64px)">Need a part designed?</p>
-<p class="cad-lead">From concept and calculations to drawings, CNC or 3D-printing files. I work in SolidWorks, FreeCAD, Rhino and other tools, whichever the project needs.</p>
+<p class="cad-lead">I can take a part from the first calculations through to drawings and CNC or 3D-printing files, in SolidWorks, FreeCAD, Rhino or whatever tool your project uses.</p>
 <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:24px 40px">
 <a href="index.html#contact" class="arrow">Contact me →</a>
 <a href="index.html#work" class="arrow">Case studies →</a>
