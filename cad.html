@@ -45,6 +45,10 @@
 .cad-gal figcaption{padding:8px 10px;background:#0C0E12;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:#CFCAC0}
 .cad-body{margin-top:32px;display:flex;flex-wrap:wrap;gap:40px}
 .cad-body>div{flex:1 1 440px;min-width:0}
+.cad-body>div:only-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;align-items:start}
+.cad-body>div:only-child>*{grid-column:1}
+.cad-body>div:only-child>.cad-draw{grid-column:2;grid-row:1 / span 6;margin-top:0}
+@media(max-width:880px){.cad-body>div:only-child{display:block}.cad-body>div:only-child>.cad-draw{margin-top:16px}}
 .cad-sub{margin:0 0 14px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;letter-spacing:.12em;color:#CFA06C}
 .cad-list{margin:0;padding-left:20px;color:#CFCAC0;display:flex;flex-direction:column;gap:12px}
 .cad-list strong{color:#FFFFFF;font-weight:500}
@@ -123,16 +127,6 @@
 </div>
 <div class="cad-body">
 <div>
-<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
-<ul class="cad-list">
-<li>I started with the hydraulics. Tip speed, Wiesner slip and an assumed hydraulic efficiency of 0.82 put the impeller at D2 130 mm with a 9 mm outlet, which gives the 20 m duty head.</li>
-<li>The blades are single arcs (β1 23.4° to β2 25°) and the volute is a 4-centre spiral ending in a 620 mm² throat and a conical diffuser, so all of the geometry can be drawn and checked by hand.</li>
-<li>The casing and bracket are cast iron, the impeller is bronze and the shaft is stainless. Bearings, the mechanical seal, keys, circlip and fasteners are bought parts, and each one is in the BOM with its standard.</li>
-<li>At 2.2 kW the shaft carries 7.24 N·m, about 18 MPa of shear once you allow for the keyway. The front 6204 bearing has an L10 life of about 30,000 h.</li>
-<li>It's first-pass textbook sizing with assumed efficiencies, so the real pump curve would still need a test or CFD.</li>
-</ul>
-</div>
-<div>
 <h3 class="cad-sub">FILES</h3>
 <div class="cad-dl">
 <a href="assets/cad/pump/centrifugal-pump-cad.zip" download>STEP files + bill of materials <span>ZIP · 1.2 MB</span></a>
@@ -182,15 +176,6 @@
 </div>
 <div class="cad-body">
 <div>
-<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
-<ul class="cad-list">
-<li>The loads come from the motor's datasheet: 2331 g of thrust and 0.47 N·m of torque at full throttle on a 17-inch prop. I doubled them to cover hard landings.</li>
-<li>I ran linear static FEA on both versions, with quadratic tetrahedra refined at the screw seats. Flight loads leave a safety factor above 100, and a hand check gives the same order of magnitude, so flight loads aren't what sizes this part.</li>
-<li>Clamp-bolt preload is. Tightening the pinch bolts bends the walls inward until they grip the tube. My first draft, with a 20.2 +0.1 channel, only reached SF 1.1. Tightening the channel to 20.1 +0.05 brings it to SF 2.0–2.4.</li>
-<li>The drawings are made for the machine shop: datums A, B and C, ISO 2768-m, and an operation-by-operation plan for a 3-axis mill that covers tool reach and chatter limits.</li>
-</ul>
-</div>
-<div>
 <h3 class="cad-sub">FILES</h3>
 <div class="cad-dl">
 <a href="assets/cad/motor-mount/drawing-b.pdf">Drawing, version B <span>PDF · A3</span></a>
@@ -226,16 +211,6 @@
 </div>
 </div>
 <div class="cad-body">
-<div>
-<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
-<ul class="cad-list">
-<li>I built the jig in the part's own drawing frame, so every jig dimension is also a drawing dimension and nothing stacks up between the two.</li>
-<li>The motor seat is the primary datum (3 ground pads). The long side face is secondary, with 2 pins 63 mm apart to stop the part rotating, and the end face is tertiary (1 pin).</li>
-<li>Every hole is drilled so the drill pushes away from the locator it has to be square to, and a rigid backstop takes the thrust.</li>
-<li>The clamp is my own design: a straight-line slider-crank toggle with a 12 mm crank and a 30 mm link. It locks 3° past dead centre, where load on the pad only presses the handle harder onto its stop, so drilling can't open it.</li>
-<li>I checked the whole motion for clashes, at every handle angle, while sliding the part in and while lifting it onto the pads, and found none.</li>
-</ul>
-</div>
 <div>
 <h3 class="cad-sub">FILES</h3>
 <div class="cad-dl">
@@ -275,16 +250,6 @@
 </div>
 </div>
 <div class="cad-body">
-<div>
-<h3 class="cad-sub">WHAT DROVE THE DESIGN</h3>
-<ul class="cad-list">
-<li>The hooks stand along the print's Z axis, so they bend across the layer lines, which is PETG's weak direction. I set the allowable strain at a third of the cross-layer break strain to leave room for opening the case again and again.</li>
-<li>The retention face is at 45°, the steepest angle that prints without support. That angle is also what lets the lid come off with a screwdriver through the windows.</li>
-<li>Both parts were checked in their print orientation: overhangs of 45° or less, bridges of 5 mm or less, and no wall thinner than 1.2 mm.</li>
-<li>I simulated the lid going on in 0.25 mm steps. Each lip deflects to 0.6 mm and seats again, with no clash at any step.</li>
-<li>PrusaSlicer with Prusa's stock MK4 profile gives 54 minutes and 15.6 g, which matches a hand check of the solid volume.</li>
-</ul>
-</div>
 <div>
 <h3 class="cad-sub">FILES</h3>
 <div class="cad-dl">
